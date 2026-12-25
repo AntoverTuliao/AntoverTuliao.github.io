@@ -150,16 +150,6 @@
         "fileUrl": ""
       },
       {
-        "title": "Injunctive Norms of Intoxicated Behaviors Scale (INIBS)",
-        "type": "Measure Under Review",
-        "languages": "English",
-        "citation": "Tuliao, Awua, Mullet, Soloski, Bradshaw, & Park (under review)",
-        "doi": "",
-        "summary": "Newly developed scale assessing perceived social approval of intoxicated behaviors and links to alcohol-related harm and protective strategies.",
-        "fileStatus": "Available Upon Request",
-        "fileUrl": ""
-      },
-      {
         "title": "Multilevel, Measurement Invariance & Latent Variable Modeling Syntax",
         "type": "Analytical Syntax (Mplus / R)",
         "languages": "Mplus · R",

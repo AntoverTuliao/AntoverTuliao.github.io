@@ -731,12 +731,8 @@ function getFilteredPublications() {
   return state.publications.items.filter(p => {
     if (category !== 'All' && p.category !== category) return false;
     if (pillar !== 'All' && !p.pillars.includes(pillar)) return false;
-    if (year !== 'All') {
-      if (year === 'In Progress') {
-        if (p.year !== null) return false;
-      } else if (String(p.year) !== year) {
-        return false;
-      }
+    if (year !== 'All' && String(p.year) !== year) {
+      return false;
     }
     if (studentOnly && !p.mentoredGrad && !p.mentoredUndergrad) return false;
     if (q) {
@@ -799,7 +795,7 @@ function renderPublications() {
           <p class="mono-label teal">01 / SCHOLARLY OUTPUT</p>
           <h1>Publications</h1>
           <p class="lead">
-            Peer-reviewed articles, book chapters, and manuscripts in progress across addiction, behavioral risk, cross-cultural health disparities, and psychometrics.
+            Peer-reviewed articles, book chapters, and encyclopedia entries across addiction, behavioral risk, cross-cultural health disparities, and psychometrics.
             <span style="display:block;font-size:0.88rem;color:var(--ink-muted);margin-top:0.4rem;">
               Author notation: <strong>†</strong> Mentored graduate student &nbsp;·&nbsp; <strong>*</strong> Mentored undergraduate student.
             </span>
@@ -827,8 +823,8 @@ function renderPublications() {
               <div class="metric-label">h-index · i10-index ${metrics.i10Index}</div>
             </div>
             <div class="metric-box">
-              <div class="metric-value">${metrics.underReviewCount}</div>
-              <div class="metric-label">Manuscripts Under Review / R&amp;R</div>
+              <div class="metric-value">${metrics.bookChaptersCount}</div>
+              <div class="metric-label">Book Chapters &amp; Encyclopedia Entries</div>
             </div>
           </div>
 
@@ -857,7 +853,7 @@ function renderPublications() {
 
           <!-- Search & Filter Controls -->
           <p class="mono-label">Complete Searchable Library</p>
-          <h2 style="margin-bottom:1.15rem;">All Works (${items.length})</h2>
+          <h2 style="margin-bottom:1.15rem;">Published Works (${items.length})</h2>
 
           <div class="pub-controls">
             <div class="pub-controls-row">
@@ -868,7 +864,6 @@ function renderPublications() {
               </select>
               <select id="pub-year" class="input-control" aria-label="Filter by year">
                 <option value="All">All Years</option>
-                <option value="In Progress" ${state.pubFilters.year === 'In Progress' ? 'selected' : ''}>Under Review / R&amp;R</option>
                 ${years.map(y => `<option value="${y}" ${state.pubFilters.year === String(y) ? 'selected' : ''}>${y}</option>`).join('')}
               </select>
               <label class="toggle-check">
@@ -878,7 +873,7 @@ function renderPublications() {
             </div>
 
             <div class="filter-pills" role="group" aria-label="Filter by publication category">
-              ${['All', 'Peer-Reviewed Article', 'Book Chapter / Encyclopedia', 'Under Review'].map(cat => `
+              ${['All', 'Peer-Reviewed Article', 'Book Chapter / Encyclopedia'].map(cat => `
                 <button type="button" class="filter-pill ${state.pubFilters.category === cat ? 'active' : ''}" data-pub-category="${esc(cat)}">
                   ${cat === 'All' ? 'All Categories' : esc(cat)}
                 </button>
@@ -899,7 +894,7 @@ function renderPublications() {
           <aside class="card" style="margin-top:2.25rem;background:var(--surface-alt);border-color:var(--border);">
             <p class="mono-label" style="margin-bottom:0.35rem;">Author Copy &amp; Copyright Notice</p>
             <p style="font-size:0.86rem;color:var(--ink-secondary);margin:0;line-height:1.65;">
-              Author copies, accepted manuscripts, and open-access PDFs on this page are provided solely for individual, non-commercial scholarly and educational use. Copyright for published versions remains with the respective publishers; please consult each article's linked DOI for the final Version of Record and exact published pagination. For proofs, book chapters, or manuscripts under review, click <strong>Request PDF</strong> to request a private copy directly from Dr. Tuliao.
+              Author copies, accepted manuscripts, and open-access PDFs on this page are provided solely for individual, non-commercial scholarly and educational use. Copyright for published versions remains with the respective publishers; please consult each article's linked DOI for the final Version of Record and exact published pagination. For proofs or book chapters, click <strong>Request PDF</strong> to request a private copy directly from Dr. Tuliao.
             </p>
           </aside>
         </div>
