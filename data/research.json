@@ -1,66 +1,70 @@
 {
-  "overview": "Research in the ARCH Lab examines how behavioral, social, and cultural determinants shape substance use, behavioral risk, and disparities in healthcare access. Across all four pillars, we apply rigorous quantitative, psychometric, and mixed-methods designs to identify modifiable mechanisms and inform scalable, culturally responsive interventions.",
+  "overview": "Research in the ARCH Lab spans the full continuum of substance use and behavioral health—from the psychological, trauma-related, and contextual risk factors that drive substance use onset and escalation, to the downstream behavioral harms that follow substance use, to the stigma, structural barriers, and cultural dynamics that shape treatment and recovery. Across our research program, we apply rigorous quantitative, psychometric, and mixed-methods designs to identify modifiable mechanisms and inform culturally responsive prevention and intervention.",
   "pillars": [
     {
       "number": "01",
-      "id": "substance-use",
-      "title": "Substance Use & Addictive Behaviors",
-      "shortTitle": "Substance Use",
+      "id": "etiology-risk",
+      "phase": "Before Substance Use",
+      "title": "Etiology & Risk Factors for Substance Use",
+      "shortTitle": "Etiology & Risk Factors",
       "image": "assets/images/pillar-substance.jpg",
-      "summary": "Examining alcohol, tobacco/e-cigarette, cannabis, and drug use trajectories through social norms, interpersonal communication, outcome expectancies, and collegiate recovery capital.",
+      "summary": "Investigating the psychological, affective, cognitive, and social risk factors that contribute to the onset, escalation, and maintenance of alcohol, tobacco/e-cigarette, cannabis, and other substance use issues—including early trauma and PTSD, emotion dysregulation and dissociation, impulsivity, outcome expectancies, and broader social-contextual influences.",
       "questions": [
-        "How do perceived norms, social network structure, and interpersonal communication drive e-cigarette and alcohol use among young adults?",
-        "What interpersonal and structural factors sustain recovery capital and client satisfaction in collegiate recovery communities?",
-        "How do expectancies, impulsivity facets, and drinking contexts shape acute substance-related consequences?"
+        "How do trauma history, PTSD symptoms, emotion dysregulation, alexithymia, and dissociative tendencies create pathways to problematic alcohol and substance use?",
+        "How do cognitive and personality vulnerabilities—such as outcome expectancies, trait impulsivity, coping motives, and psychological distress—interact to accelerate substance use severity and relapse risk?",
+        "How do social and interpersonal environments—including perceived norms, peer and partner influences, and social networks—shape substance use initiation and escalation among young adults?"
       ],
-      "tags": ["Alcohol & Vaping", "Social Networks & Norms", "Collegiate Recovery", "Outcome Expectancies"]
+      "tags": ["Trauma & PTSD", "Emotion Regulation & Dissociation", "Outcome Expectancies & Impulsivity", "Social & Contextual Risk"]
     },
     {
       "number": "02",
-      "id": "culture-disparities",
-      "title": "Culture, Minority Stress & Health Disparities",
-      "shortTitle": "Culture & Disparities",
-      "image": "assets/images/pillar-culture.jpg",
-      "summary": "Investigating how cultural norms, racial/ethnic context, and sexual/gender minority stress shape mental health, substance use expression, and disparities across U.S., Filipinx/a/o, and international populations.",
+      "id": "behavioral-risk-harm",
+      "phase": "After / Alongside Use",
+      "title": "Substance-Related Behavioral Risks & Harm Reduction",
+      "shortTitle": "Behavioral Risk & Harm Reduction",
+      "image": "assets/images/pillar-protective.jpg",
+      "summary": "Examining the acute and downstream behavioral consequences of substance use—with particular focus on alcohol-involved sexual assault victimization and perpetration, intimate partner violence, and risky sexual behaviors—and evaluating protective behavioral strategies (PBS) and brief harm-reduction interventions to mitigate those harms.",
       "questions": [
-        "How do cultural constructs such as hiya (loss of face), stigma, and self-construal alter symptom expression and help-seeking between U.S. and Philippine samples?",
-        "How do sexual orientation and gender identity (SOGI) microaggressions and intraminority stress contribute to substance use disparities?",
-        "How can evidence-based substance use interventions be culturally adapted for Filipinx/a/o Americans and underserved rural communities?"
+        "What cognitive, affective, and situational mechanisms link alcohol and substance use to sexual assault perpetration, sexual victimization/revictimization, and intimate partner aggression?",
+        "How do alcohol use severity, partner dynamics, and sexual motives increase risky sexual behaviors—and where are the highest-leverage points for prevention?",
+        "For whom and under what conditions do Protective Behavioral Strategies (PBS) and brief digital or behavioral interventions reduce substance-related sexual and interpersonal harms?"
       ],
-      "tags": ["Cross-Cultural Psychology", "Filipinx/a/o Health", "LGBTQ+ Minority Stress", "Global Health"]
+      "tags": ["Sexual Assault Prevention", "Sexual Risk Behaviors", "Protective Behavioral Strategies (PBS)", "Harm Reduction Interventions"]
     },
     {
       "number": "03",
-      "id": "access-stigma",
-      "title": "Help-Seeking, Stigma & Care Access",
-      "shortTitle": "Access & Implementation",
+      "id": "care-access-recovery",
+      "phase": "Care, Treatment & Recovery",
+      "title": "Help-Seeking, Stigma, Treatment & Recovery Systems",
+      "shortTitle": "Care Access & Recovery",
       "image": "assets/images/pillar-access.jpg",
-      "summary": "Mapping barriers and facilitators to behavioral health and substance use treatment—from public and private stigma to provider search, Medication-Assisted Treatment (MAT), and workforce implementation.",
+      "summary": "Mapping psychological, social, and structural barriers to mental health and substance use care—from public and private stigma and provider search behavior to Medication-Assisted Treatment (MAT), workforce evidence-based practice, community-based rehabilitation, and recovery capital in collegiate and community settings.",
       "questions": [
-        "What public, private, and organizational barriers impede uptake of Medication-Assisted Treatment (MAT) and evidence-based care?",
-        "How do individuals search for, evaluate, and select mental health and addiction professionals under real-world cognitive burden?",
-        "What training and implementation supports empower Licensed Chemical Dependency Counselors (LCDCs) and community workers in rural and low-resource settings?"
+        "How do public and private stigma, loss of face, and information-search barriers influence whether and how individuals seek mental health or substance use treatment?",
+        "What organizational and workforce factors facilitate or impede adoption of Medication-Assisted Treatment (MAT) and evidence-based practices among substance use clinicians (e.g., LCDCs)?",
+        "What individual, social, and programmatic factors sustain recovery capital and prevent relapse across collegiate recovery communities and low-resource community-based treatment settings?"
       ],
-      "tags": ["Stigma & Help-Seeking", "MAT Implementation", "LCDC Workforce", "Community-Based Care"]
+      "tags": ["Stigma & Help-Seeking", "Provider Search & Telehealth", "MAT & Workforce Implementation", "Recovery & Relapse Prevention"]
     },
     {
       "number": "04",
-      "id": "risk-harm-reduction",
-      "title": "Behavioral Risk & Harm Reduction",
-      "shortTitle": "Risk & Harm Reduction",
-      "image": "assets/images/pillar-protective.jpg",
-      "summary": "Understanding co-occurring behavioral risks—including alcohol-involved sexual risk, sexual victimization, trauma, and aggression—and evaluating protective behavioral strategies and digital interventions.",
+      "id": "culture-disparities",
+      "phase": "Cultural & Equity Context",
+      "title": "Culture, Minority Stress & Health Disparities",
+      "shortTitle": "Culture & Disparities",
+      "image": "assets/images/pillar-culture.jpg",
+      "summary": "Investigating how cultural values, racial/ethnic context, and sexual and gender minority stress shape mental health, substance use, interpersonal risk, and disparities in care across U.S., Filipinx/a/o, LGBTQ+, and international populations.",
       "questions": [
-        "How do alcohol use severity, trauma history, dissociation, and contextual cues alter sexual risk perception and protective behavioral intentions?",
-        "When and for whom do Protective Behavioral Strategies (PBS) buffer the link between impulsivity, heavy drinking, and risky sexual behavior?",
-        "How can telehealth, text-messaging, mobile apps, and virtual reality (VR) expand low-barrier harm reduction and prevention?"
+        "How do cultural constructs (such as hiya / loss of face, self-construal, and cultural stigma) alter symptom expression, interpersonal risk, and help-seeking between U.S. and Philippine populations?",
+        "How do sexual orientation and gender identity (SOGI) microaggressions, perpetration factors, and intraminority stress contribute to substance use and mental health disparities?",
+        "How can screening instruments and evidence-based substance use interventions be psychometrically validated and culturally adapted for Filipinx/a/o Americans and underserved communities?"
       ],
-      "tags": ["Protective Behavioral Strategies", "Sexual Risk & Victimization", "Trauma & Emotion Regulation", "Digital & VR Interventions"]
+      "tags": ["Cross-Cultural Psychology", "Filipinx/a/o Behavioral Health", "LGBTQ+ Minority Stress", "Cultural Adaptation"]
     }
   ],
   "methodsCore": {
     "title": "Cross-Cutting Core: Quantitative Methods & Psychometric Science",
-    "description": "Every pillar in the ARCH Lab is anchored by methodological rigor: multilevel modeling, egocentric social network analysis, structural equation and latent variable modeling, cross-cultural measurement invariance testing, and psychometric scale development."
+    "description": "Anchoring all ARCH Lab projects is a commitment to methodological and measurement rigor—including psychometric scale development, cross-cultural measurement invariance testing, latent variable and structural equation modeling, multilevel modeling, and mixed-methods evaluation."
   },
   "grants": [
     {

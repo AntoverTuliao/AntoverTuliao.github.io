@@ -105,64 +105,102 @@ function renderFrameworkModule(sectionPrefix = 'home') {
   const pillars = state.research.pillars;
   const active = pillars[state.activeFrameworkPillar] || pillars[0];
 
+  const topNodes = [
+    { idx: 0, x: 10, phase: '01 · BEFORE USE', label1: 'Etiology & Risk', label2: 'for Substance Use' },
+    { idx: 1, x: 189, phase: '02 · AFTER USE', label1: 'Behavioral Risks &', label2: 'Harm Reduction' },
+    { idx: 2, x: 368, phase: '03 · CARE & RECOVERY', label1: 'Help-Seeking, Stigma', label2: '& Care Systems' }
+  ];
+  const isP4Active = state.activeFrameworkPillar === 3;
+
   return `
     <div class="framework-box">
       <div class="framework-layout">
         <div>
           <p class="mono-label teal">Interactive Research Framework</p>
           <p style="font-size:0.9rem;color:var(--ink-muted);margin:0 0 1.25rem;">
-            Select any ARCH Lab pillar to inspect its core research questions and translational pathways.
+            Follow the ARCH Lab continuum—from upstream risk factors before substance use, to downstream harms and harm reduction, to treatment and recovery—framed by culture and equity. Select any pillar to inspect its guiding questions.
           </p>
-          <svg class="framework-svg" viewBox="0 0 520 330" role="img" aria-label="ARCH Lab Conceptual Framework linking four research pillars through quantitative methods to equitable behavioral health">
-            <!-- Arch Bridge connecting all 4 pillars -->
-            <path d="M 48 250 C 48 110, 140 50, 260 50 C 380 50, 472 110, 472 250"
-                  fill="none" stroke="#DCE4EC" stroke-width="26" stroke-linecap="round"/>
-            <path d="M 48 250 C 48 110, 140 50, 260 50 C 380 50, 472 110, 472 250"
-                  fill="none" stroke="#3B6E8C" stroke-width="2" stroke-dasharray="5 5"/>
+          <svg class="framework-svg" viewBox="0 0 540 358" role="img" aria-label="ARCH Lab Conceptual Framework showing the continuum from Etiology and Risk Factors to Behavioral Risks and Harm Reduction to Care and Recovery, framed by Culture and Health Disparities and anchored by Quantitative and Psychometric Science">
+            <defs>
+              <marker id="${sectionPrefix}-fw-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 9 5 L 0 9 z" fill="#3B6E8C"/>
+              </marker>
+            </defs>
 
-            <!-- Center Keystone: Quantitative & Psychometric Core -->
-            <rect x="116" y="136" width="288" height="72" rx="12" fill="#162A45"/>
-            <text x="260" y="163" text-anchor="middle" fill="#8FC4B9" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2">METHODOLOGICAL CORE</text>
-            <text x="260" y="185" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" font-weight="700">Quantitative &amp; Psychometric Science</text>
+            <!-- Continuum Header -->
+            <text x="270" y="16" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="8.8" font-weight="600" letter-spacing="1.1">CONTINUUM OF SUBSTANCE USE &amp; BEHAVIORAL HEALTH</text>
 
-            <!-- Connecting spokes -->
-            <line x1="115" y1="88" x2="170" y2="138" stroke="#3B6E8C" stroke-width="1.5"/>
-            <line x1="405" y1="88" x2="350" y2="138" stroke="#3B6E8C" stroke-width="1.5"/>
-            <line x1="115" y1="214" x2="170" y2="206" stroke="#2A8C78" stroke-width="1.5"/>
-            <line x1="405" y1="214" x2="350" y2="206" stroke="#2A8C78" stroke-width="1.5"/>
+            <!-- Subtle Arch Backdrop -->
+            <path d="M 54 148 C 120 42, 420 42, 486 148"
+                  fill="none" stroke="#DCE4EC" stroke-width="18" stroke-linecap="round" opacity="0.55"/>
 
-            <!-- Bottom Outcome Bar -->
-            <rect x="65" y="278" width="390" height="40" rx="8" fill="#E6F4F1" stroke="#2A8C78" stroke-width="1.2"/>
-            <text x="260" y="302" text-anchor="middle" fill="#162A45" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700">Equitable Care · Harm Reduction · Population Health</text>
+            <!-- Temporal Arrows between Pillars 01 -> 02 -> 03 -->
+            <line x1="173" y1="73" x2="186" y2="73" stroke="#3B6E8C" stroke-width="1.8" marker-end="url(#${sectionPrefix}-fw-arrow)"/>
+            <line x1="352" y1="73" x2="365" y2="73" stroke="#3B6E8C" stroke-width="1.8" marker-end="url(#${sectionPrefix}-fw-arrow)"/>
 
-            <!-- 4 Interactive Pillar Nodes -->
-            ${[
-              { idx: 0, x: 16, y: 22, label1: '01 · Substance Use', label2: '& Addictive Behaviors' },
-              { idx: 1, x: 304, y: 22, label1: '02 · Culture & Health', label2: 'Disparities' },
-              { idx: 2, x: 16, y: 214, label1: '03 · Help-Seeking,', label2: 'Stigma & Care Access' },
-              { idx: 3, x: 304, y: 214, label1: '04 · Behavioral Risk', label2: '& Harm Reduction' }
-            ].map(n => {
+            <!-- Vertical Contextual Connectors (Pillar 04 framing Pillars 01-03) -->
+            <line x1="91" y1="116" x2="91" y2="146" stroke="#3B6E8C" stroke-width="1.4" stroke-dasharray="4 3"/>
+            <line x1="270" y1="116" x2="270" y2="146" stroke="#3B6E8C" stroke-width="1.4" stroke-dasharray="4 3"/>
+            <line x1="449" y1="116" x2="449" y2="146" stroke="#3B6E8C" stroke-width="1.4" stroke-dasharray="4 3"/>
+
+            <!-- Pillars 01, 02, 03 Interactive Continuum Nodes -->
+            ${topNodes.map(n => {
               const isAct = n.idx === state.activeFrameworkPillar;
               return `
                 <g class="fw-node" data-fw-index="${n.idx}" id="${sectionPrefix}-fw-node-${n.idx}" tabindex="0" role="button" aria-pressed="${isAct}">
-                  <rect x="${n.x}" y="${n.y}" width="200" height="58" rx="10"
+                  <rect x="${n.x}" y="30" width="162" height="86" rx="10"
                         fill="${isAct ? '#2A8C78' : '#FFFFFF'}"
                         stroke="${isAct ? '#162A45' : '#3B6E8C'}"
                         stroke-width="${isAct ? '2' : '1.4'}"/>
-                  <text x="${n.x + 100}" y="${n.y + 25}" text-anchor="middle"
+                  <text x="${n.x + 81}" y="51" text-anchor="middle"
+                        fill="${isAct ? '#D4F0E9' : '#2A8C78'}"
+                        font-family="JetBrains Mono, monospace" font-size="8.2" font-weight="600" letter-spacing="0.6">${n.phase}</text>
+                  <text x="${n.x + 81}" y="75" text-anchor="middle"
                         fill="${isAct ? '#FFFFFF' : '#162A45'}"
-                        font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700">${n.label1}</text>
-                  <text x="${n.x + 100}" y="${n.y + 42}" text-anchor="middle"
+                        font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700">${n.label1}</text>
+                  <text x="${n.x + 81}" y="93" text-anchor="middle"
                         fill="${isAct ? '#E6F4F1' : '#3E5268'}"
-                        font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="500">${n.label2}</text>
+                        font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="500">${n.label2}</text>
                 </g>
               `;
             }).join('')}
+
+            <!-- Pillar 04 Full-Width Contextual & Equity Frame -->
+            <g class="fw-node" data-fw-index="3" id="${sectionPrefix}-fw-node-3" tabindex="0" role="button" aria-pressed="${isP4Active}">
+              <rect x="18" y="148" width="504" height="68" rx="11"
+                    fill="${isP4Active ? '#2A8C78' : '#FFFFFF'}"
+                    stroke="${isP4Active ? '#162A45' : '#3B6E8C'}"
+                    stroke-width="${isP4Active ? '2' : '1.5'}"/>
+              <text x="270" y="168" text-anchor="middle"
+                    fill="${isP4Active ? '#D4F0E9' : '#2A8C78'}"
+                    font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="600" letter-spacing="0.9">04 · CULTURAL &amp; EQUITY CONTEXT</text>
+              <text x="270" y="187" text-anchor="middle"
+                    fill="${isP4Active ? '#FFFFFF' : '#162A45'}"
+                    font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700">Culture, Minority Stress &amp; Health Disparities</text>
+              <text x="270" y="204" text-anchor="middle"
+                    fill="${isP4Active ? '#E6F4F1' : '#4A6075'}"
+                    font-family="Plus Jakarta Sans, sans-serif" font-size="9.6" font-weight="500">U.S. &amp; Philippines · Filipinx/a/o Health · LGBTQ+ Minority Stress · Underserved Care</text>
+            </g>
+
+            <!-- Connectors into Methodological Core -->
+            <line x1="160" y1="216" x2="160" y2="238" stroke="#162A45" stroke-width="1.3" opacity="0.45"/>
+            <line x1="270" y1="216" x2="270" y2="238" stroke="#162A45" stroke-width="1.3" opacity="0.45"/>
+            <line x1="380" y1="216" x2="380" y2="238" stroke="#162A45" stroke-width="1.3" opacity="0.45"/>
+
+            <!-- Cross-Cutting Methodological Core -->
+            <rect x="44" y="238" width="452" height="66" rx="11" fill="#162A45"/>
+            <text x="270" y="258" text-anchor="middle" fill="#8FC4B9" font-family="JetBrains Mono, monospace" font-size="8.6" font-weight="600" letter-spacing="1.1">CROSS-CUTTING METHODOLOGICAL CORE</text>
+            <text x="270" y="277" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700">Quantitative Methods &amp; Psychometric Science</text>
+            <text x="270" y="294" text-anchor="middle" fill="#CBD8E6" font-family="Plus Jakarta Sans, sans-serif" font-size="9.4" font-weight="500">Scale Development · Measurement Invariance · Multilevel &amp; Latent Modeling</text>
+
+            <!-- Bottom Outcome Bar -->
+            <rect x="75" y="318" width="390" height="32" rx="8" fill="#E6F4F1" stroke="#2A8C78" stroke-width="1.2"/>
+            <text x="270" y="338" text-anchor="middle" fill="#162A45" font-family="Plus Jakarta Sans, sans-serif" font-size="10.8" font-weight="700">Equitable Care · Harm Reduction · Population Health</text>
           </svg>
         </div>
 
         <div class="fw-detail-panel" id="${sectionPrefix}-fw-detail">
-          <p class="mono-label teal">Pillar ${esc(active.number)} of 04</p>
+          <p class="mono-label teal">Pillar ${esc(active.number)} of 04${active.phase ? ` · ${esc(active.phase)}` : ''}</p>
           <h3>${esc(active.title)}</h3>
           <p style="color:var(--ink-secondary);font-size:0.94rem;margin:0 0 0.75rem;">${esc(active.summary)}</p>
           <p class="mono-label" style="margin:0.85rem 0 0.35rem;">Guiding Questions</p>
@@ -325,7 +363,7 @@ function renderHome() {
                   <img src="${esc(p.image)}" alt="${esc(p.title)}">
                 </div>
                 <div class="pillar-body">
-                  <span class="pillar-num">PILLAR ${esc(p.number)}</span>
+                  <span class="pillar-num">PILLAR ${esc(p.number)}${p.phase ? ` · ${esc(p.phase.toUpperCase())}` : ''}</span>
                   <h3>${esc(p.title)}</h3>
                   <p>${esc(p.summary)}</p>
                   <div class="tag-row">
@@ -487,7 +525,7 @@ function renderAbout() {
    VIEW 3: RESEARCH
    ========================================================================== */
 function renderResearch() {
-  const { overview, pillars, grants } = state.research;
+  const { overview, pillars, methodsCore, grants } = state.research;
   return `
     <div class="view-enter">
       <section class="page-header">
@@ -513,7 +551,7 @@ function renderResearch() {
                   <img src="${esc(p.image)}" alt="${esc(p.title)}">
                 </div>
                 <div class="pillar-body">
-                  <span class="pillar-num">PILLAR ${esc(p.number)}</span>
+                  <span class="pillar-num">PILLAR ${esc(p.number)}${p.phase ? ` · ${esc(p.phase.toUpperCase())}` : ''}</span>
                   <h3>${esc(p.title)}</h3>
                   <p>${esc(p.summary)}</p>
                   <ul class="fw-questions" style="margin:0 0 1.15rem;">
@@ -526,6 +564,14 @@ function renderResearch() {
               </article>
             `).join('')}
           </div>
+
+          ${methodsCore ? `
+            <div class="card" style="margin-top:2rem;background:var(--navy-900);color:#FFFFFF;border-color:var(--navy-900);">
+              <p class="mono-label" style="color:#8FC4B9;margin-bottom:0.45rem;">CROSS-CUTTING METHODOLOGICAL CORE</p>
+              <h3 style="color:#FFFFFF;margin-bottom:0.65rem;">${esc(methodsCore.title.replace(/^Cross-Cutting Core:\s*/i, ''))}</h3>
+              <p style="color:#DCE6F0;margin:0;max-width:78ch;line-height:1.7;">${esc(methodsCore.description)}</p>
+            </div>
+          ` : ''}
         </div>
       </section>
 
@@ -733,10 +779,7 @@ function renderPublications() {
   const { pi } = state.site;
   const years = [...new Set(items.filter(i => i.year).map(i => i.year))].sort((a, b) => b - a);
   const pillars = [
-    'Substance Use & Addictive Behaviors',
-    'Culture, Minority Stress & Health Disparities',
-    'Help-Seeking, Stigma & Care Access',
-    'Behavioral Risk & Harm Reduction',
+    ...state.research.pillars.map(p => p.title),
     'Quantitative Methods & Psychometrics'
   ];
   const featured = items.filter(i => i.featured);
