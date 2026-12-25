@@ -10,77 +10,133 @@
     {
       "name": "Maria Veronica Felipe",
       "role": "Ph.D. Candidate",
-      "expected": "Expected Summer 2026",
-      "focus": "Implementation science, Theoretical Domains Framework in substance use services, and culturally responsive Filipinx/a/o behavioral health."
+      "focus": "Implementation science, Theoretical Domains Framework in substance use services, and culturally responsive Filipinx/a/o behavioral health.",
+      "workPage": "https://www.issup.net/about-issup/acknowledgements/ma-veronica-felipe",
+      "workLabel": "ISSUP Profile"
     },
     {
       "name": "MariePearl Agordzo",
       "role": "Ph.D. Candidate",
-      "expected": "Expected Summer 2026",
-      "focus": "Injunctive drinking norms, self-construal, drinking civility, e-cigarette social influence, and collegiate recovery capital."
+      "focus": "Injunctive drinking norms, self-construal, drinking civility, e-cigarette social influence, and collegiate recovery capital.",
+      "googleScholar": "https://scholar.google.com/citations?user=IszggdUAAAAJ&hl=en"
     },
     {
       "name": "Darian A. Lopez",
       "role": "Ph.D. Candidate",
-      "expected": "Expected Summer 2026",
-      "focus": "Intraminority stress psychometrics in LGB communities, collegiate recovery satisfaction, early trauma, and alcohol-related risk."
+      "focus": "Intraminority stress psychometrics in LGB communities, collegiate recovery satisfaction, early trauma, and alcohol-related risk.",
+      "orcid": "https://orcid.org/0009-0008-8683-4917"
     },
     {
       "name": "Israel O. Ayenigbara",
       "role": "Ph.D. Candidate",
-      "expected": "Expected Summer 2026",
-      "focus": "Social media exposure and cannabis motives, collegiate recovery capital, and protective behavioral strategies among young adults."
+      "focus": "Social media exposure and cannabis motives, collegiate recovery capital, and protective behavioral strategies among young adults.",
+      "googleScholar": "https://scholar.google.com/citations?user=rzhh4QOXWoYC&hl=en"
     },
     {
       "name": "Angela Lorraine Cunanan",
       "role": "Ph.D. Student",
-      "expected": "Expected Summer 2027",
-      "focus": "Addictive disorders, health behaviors, and culturally informed prevention and treatment processes."
+      "focus": "Addictive disorders, health behaviors, stigma, hope, and culturally informed prevention and treatment processes.",
+      "googleScholar": "https://scholar.google.com/citations?user=mLGRq5IAAAAJ&hl=en",
+      "orcid": "https://orcid.org/0000-0002-6086-1254"
     },
     {
       "name": "Natalie Fornieri",
       "role": "Ph.D. Student",
-      "expected": "Expected Summer 2028",
       "focus": "Substance use behaviors, behavioral risk factors, and evidence-based addiction recovery."
     }
   ],
   "doctoralAlumni": [
     {
-      "name": "Queen E. Adeyemo, Ph.D.",
+      "name": "Queen E. Adeyemo, Ph.D., M.D.",
       "graduated": "August 2026",
       "role": "Dissertation Advisee (Chair)",
-      "focus": "Sexual victimization risk perception, rape myth acceptance, alcohol-involved sexual risk, and protective behavioral intentions."
+      "focus": "Sexual victimization risk perception, rape myth acceptance, alcohol-involved sexual risk, and protective behavioral intentions.",
+      "googleScholar": "https://scholar.google.com/citations?user=qy3EMU4AAAAJ&hl=en"
     },
     {
       "name": "Lilian Ohene, Ph.D.",
       "graduated": "August 2025",
       "role": "Dissertation Advisee (Chair)",
-      "focus": "Partner influence, trait impulsivity, alcohol-related protective behavioral strategies, and sexual risk behaviors."
+      "focus": "Partner influence, trait impulsivity, alcohol-related protective behavioral strategies, and sexual risk behaviors.",
+      "firstPosition": "Postdoctoral Fellow, The PREMIER Center, College of Pharmacy, University of Houston",
+      "currentPosition": "Postdoctoral Fellow, The PREMIER Center, College of Pharmacy, University of Houston",
+      "googleScholar": "https://scholar.google.com/citations?user=LmFcoNMAAAAJ&hl=en",
+      "workPage": "https://www.uh.edu/pharmacy/research/centers-and-institutes/the-premier-center/trainee-education-research/",
+      "workLabel": "UH PREMIER Center"
     },
     {
-      "name": "Nephtaly J. B. Botor, Ph.D.",
+      "name": "Nephtaly Joel B. Botor, Ph.D.",
       "graduated": "August 2024",
       "role": "Dissertation Advisee (Chair)",
-      "focus": "Sexual orientation and gender identity (SOGI) microaggressions, scale development (SOMS-P / GIMS-P), alcohol severity, and minority stress."
+      "focus": "Sexual orientation and gender identity (SOGI) microaggressions, scale development (SOMS-P / GIMS-P), alcohol severity, and minority stress.",
+      "firstPosition": "Associate Professor, Dept. of Human and Family Development Studies, University of the Philippines Los Baños",
+      "currentPosition": "Associate Professor, Dept. of Human and Family Development Studies, University of the Philippines Los Baños",
+      "googleScholar": "https://scholar.google.com/citations?user=hmFMNcwAAAAJ&hl=en",
+      "workPage": "https://pinoycounselor.com/",
+      "workLabel": "Website"
     },
     {
       "name": "Joshua Awua, Ph.D.",
       "graduated": "August 2024",
-      "role": "Dissertation Advisee (Chair) · Research Assistant Professor, UNL RDARC",
-      "focus": "Social networks, perceived norms, e-cigarette use, collegiate recovery, and virtual reality digital therapeutics."
+      "role": "Dissertation Advisee (Chair)",
+      "focus": "Social networks, perceived norms, e-cigarette use, collegiate recovery, and virtual reality digital therapeutics.",
+      "firstPosition": "Postdoctoral Research Associate, School of Social Work, University of Texas at Arlington (2024–2026)",
+      "currentPosition": "Research Assistant Professor, Rural Drug Addiction Research Center (RDARC), University of Nebraska–Lincoln",
+      "googleScholar": "https://scholar.google.com/citations?user=t1EtBeIAAAAJ&hl=en",
+      "workPage": "https://directory.unl.edu/people/jawua2",
+      "workLabel": "UNL Directory",
+      "website": "https://joshuaawua.com/"
     },
     {
       "name": "Natira D. (Staats) Mullet, Ph.D.",
       "graduated": "August 2020",
       "role": "Dissertation Advisee (Chair)",
-      "focus": "Early trauma, emotion dysregulation, alcohol-involved sexual victimization, and brief text-messaging interventions."
+      "focus": "Early trauma, emotion dysregulation, alcohol-involved sexual victimization, and brief text-messaging interventions.",
+      "firstPosition": "Postdoctoral Research Associate, CYFS, University of Nebraska–Lincoln (followed by Assistant Professor, North Dakota State University)",
+      "currentPosition": "Assistant Professor (CMFT), Dept. of Community, Family, and Addiction Sciences, Texas Tech University",
+      "workPage": "https://www.depts.ttu.edu/hs/cfas/mullet.php",
+      "workLabel": "TTU Faculty Page"
     }
   ],
   "pastGradLabMembers": [
-    "Lauren E. Lewis",
-    "Lindsay G. Hawkins",
-    "Danielle Lauricella",
-    "Derek Holyoak"
+    {
+      "name": "Lauren E. East (formerly Lewis), Ph.D., LPC, LAC",
+      "role": "Past Graduate Lab Member · Ph.D. ADRS (2024)",
+      "focus": "Collegiate recovery communities, recovery capital, Medication-Assisted Treatment perceptions, and emerging adult recovery pathways.",
+      "firstPosition": "Postdoctoral Fellow, Collaborative Hub for Emerging Adult Recovery Research (CHEARR), UConn School of Medicine (2024–2025)",
+      "currentPosition": "Assistant Professor (ADRS), Dept. of Community, Family, and Addiction Sciences, Texas Tech University",
+      "googleScholar": "https://scholar.google.com/citations?user=dlw0SrcAAAAJ&hl=en",
+      "workPage": "https://www.depts.ttu.edu/hs/cfas/lewis.php",
+      "workLabel": "TTU Faculty Page"
+    },
+    {
+      "name": "Lindsey G. Hawkins, Ph.D.",
+      "role": "Past Graduate Lab Member · Ph.D. CMFT",
+      "focus": "Early trauma, alexithymia, alcohol-involved sexual victimization and perpetration, and help-seeking pathways.",
+      "firstPosition": "Assistant Professor, School of Family, Consumer and Nutrition Sciences, Northern Illinois University",
+      "currentPosition": "College Assistant Professor (MFT), College of Health and Human Services, Abilene Christian University",
+      "googleScholar": "https://scholar.google.com/citations?user=IX4C1FcAAAAJ&hl=en",
+      "workPage": "https://acu.edu/academics/health-human-services/faculty/",
+      "workLabel": "ACU Faculty Page"
+    },
+    {
+      "name": "Danielle (Dani) Lauricella, Ph.D., LMFT",
+      "role": "Past Graduate Lab Member · Ph.D. CMFT",
+      "focus": "Private stigma and barriers to online and face-to-face therapy, relational distress, and trauma-informed clinical care.",
+      "firstPosition": "Clinical Practice — Marriage & Family Therapist",
+      "currentPosition": "Marriage & Family Therapist, Lauricella Therapy, PLLC (Idaho Falls, ID)",
+      "googleScholar": "https://scholar.google.com/citations?user=z_mAOw8AAAAJ&hl=en",
+      "workPage": "https://therapyfinder.com/therapist/dani-lauricella-phd-lmft-idaho-falls-id",
+      "workLabel": "Clinical Practice"
+    },
+    {
+      "name": "Derek Holyoak, Ph.D.",
+      "role": "Past Graduate Lab Member · Ph.D. CMFT (2021)",
+      "focus": "Substance use stigma measurement (SSUS), help-seeking nomological networks, and evidence-based clinical psychotherapy.",
+      "currentPosition": "Assistant Clinical Professor & Marriage and Family Therapist, Counseling and Psychological Services (CAPS), Brigham Young University",
+      "workPage": "https://caps.byu.edu/directory/derek-holyoak",
+      "workLabel": "BYU CAPS Profile"
+    }
   ],
   "undergradAlumni": [
     "Claire Babcock", "Marshall Bergman", "Jack Benner", "Quiana Diaz",

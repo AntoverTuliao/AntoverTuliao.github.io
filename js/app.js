@@ -48,13 +48,15 @@ function esc(str = '') {
 }
 
 function initials(name) {
-  return name
-    .replace(/,?\s*Ph\.D\.?/gi, '')
+  const words = name
+    .replace(/\([^)]*\)/g, '')
+    .split(',')[0]
+    .trim()
     .split(/\s+/)
-    .filter(Boolean)
-    .slice(0, 2)
-    .map(w => w[0].toUpperCase())
-    .join('');
+    .filter(w => w && !/^[A-Za-z]\.$/.test(w));
+  if (words.length === 0) return '';
+  if (words.length === 1) return words[0].slice(0, 2).toUpperCase();
+  return (words[0][0] + words[words.length - 1][0]).toUpperCase();
 }
 
 function showToast(msg) {
@@ -611,6 +613,43 @@ function renderResearch() {
 /* ==========================================================================
    VIEW 4: PEOPLE & PARTNERSHIPS (Includes Collaborators; NO Ghana)
    ========================================================================== */
+function renderPersonLinks(p) {
+  const links = [];
+  if (p.googleScholar) {
+    links.push(`<a href="${esc(p.googleScholar)}" target="_blank" rel="noopener noreferrer" class="chip-link">Google Scholar ↗</a>`);
+  }
+  if (p.workPage) {
+    links.push(`<a href="${esc(p.workPage)}" target="_blank" rel="noopener noreferrer" class="chip-link">${esc(p.workLabel || 'Work Page')} ↗</a>`);
+  }
+  if (p.website) {
+    links.push(`<a href="${esc(p.website)}" target="_blank" rel="noopener noreferrer" class="chip-link">Website ↗</a>`);
+  }
+  if (p.orcid) {
+    links.push(`<a href="${esc(p.orcid)}" target="_blank" rel="noopener noreferrer" class="chip-link">ORCID ↗</a>`);
+  }
+  return links.length ? `<div class="person-links">${links.join('')}</div>` : '';
+}
+
+function renderPersonPositions(p) {
+  if (!p.firstPosition && !p.currentPosition) return '';
+  return `
+    <div class="person-positions">
+      ${p.firstPosition ? `
+        <p class="person-pos-item">
+          <span class="person-pos-label">First Position</span>
+          ${esc(p.firstPosition)}
+        </p>
+      ` : ''}
+      ${p.currentPosition ? `
+        <p class="person-pos-item">
+          <span class="person-pos-label">Current Position</span>
+          ${esc(p.currentPosition)}
+        </p>
+      ` : ''}
+    </div>
+  `;
+}
+
 function renderPeople() {
   const { pi, currentGradStudents, doctoralAlumni, pastGradLabMembers, undergradAlumni, partnerships } = state.people;
   return `
@@ -652,8 +691,9 @@ function renderPeople() {
                 <article class="person-card">
                   <div class="person-avatar" aria-hidden="true">${initials(s.name)}</div>
                   <div class="person-name">${esc(s.name)}</div>
-                  <div class="person-role">${esc(s.role)} · ${esc(s.expected)}</div>
+                  <div class="person-role">${esc(s.role)}</div>
                   <p class="person-focus">${esc(s.focus)}</p>
+                  ${renderPersonLinks(s)}
                 </article>
               `).join('')}
             </div>
@@ -669,23 +709,34 @@ function renderPeople() {
                   <div class="person-name">${esc(a.name)}</div>
                   <div class="person-role">Ph.D. ${esc(a.graduated)} · ${esc(a.role)}</div>
                   <p class="person-focus">${esc(a.focus)}</p>
+                  ${renderPersonPositions(a)}
+                  ${renderPersonLinks(a)}
                 </article>
               `).join('')}
             </div>
           </div>
 
-          <div class="two-col-grid" style="margin-top:2.5rem;">
-            <div class="card">
-              <p class="mono-label">Past Graduate Lab Members</p>
-              <div class="alumni-names-wrap" style="margin-top:0.75rem;">
-                ${pastGradLabMembers.map(n => `<span class="tag tag-slate">${esc(n)}</span>`).join('')}
-              </div>
+          <div style="margin-top:3.5rem;">
+            <p class="mono-label teal">04 / PAST GRADUATE LAB MEMBERS</p>
+            <h2 style="margin-bottom:1.5rem;">Former Graduate Researchers (${pastGradLabMembers.length})</h2>
+            <div class="two-col-grid">
+              ${pastGradLabMembers.map(m => `
+                <article class="person-card">
+                  <div class="person-avatar alumni" aria-hidden="true">${initials(m.name)}</div>
+                  <div class="person-name">${esc(m.name)}</div>
+                  <div class="person-role">${esc(m.role)}</div>
+                  <p class="person-focus">${esc(m.focus)}</p>
+                  ${renderPersonPositions(m)}
+                  ${renderPersonLinks(m)}
+                </article>
+              `).join('')}
             </div>
-            <div class="card">
-              <p class="mono-label">Mentored Undergraduate Research Assistants (TTU)</p>
-              <div class="alumni-names-wrap" style="margin-top:0.75rem;">
-                ${undergradAlumni.map(n => `<span class="tag">${esc(n)}</span>`).join('')}
-              </div>
+          </div>
+
+          <div class="card" style="margin-top:2.5rem;">
+            <p class="mono-label">Mentored Undergraduate Research Assistants (TTU)</p>
+            <div class="alumni-names-wrap" style="margin-top:0.75rem;">
+              ${undergradAlumni.map(n => `<span class="tag">${esc(n)}</span>`).join('')}
             </div>
           </div>
         </div>
@@ -696,7 +747,7 @@ function renderPeople() {
         <div class="container">
           <div class="section-header">
             <div>
-              <p class="mono-label teal">04 / COLLABORATORS &amp; PARTNERSHIPS</p>
+              <p class="mono-label teal">05 / COLLABORATORS &amp; PARTNERSHIPS</p>
               <h2>Academic, Cross-Cultural &amp; Community Partners</h2>
             </div>
             <a href="#connect" class="btn btn-secondary btn-sm">Propose a Collaboration</a>
