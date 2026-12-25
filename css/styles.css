@@ -1214,6 +1214,7 @@ h3 {
   margin: 0.2rem 0 0;
 }
 
+.person-dissertation,
 .person-positions {
   margin-top: 0.55rem;
   padding-top: 0.65rem;
@@ -1221,6 +1222,19 @@ h3 {
   display: flex;
   flex-direction: column;
   gap: 0.45rem;
+}
+
+.person-diss-link {
+  color: var(--navy);
+  font-style: italic;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color var(--transition);
+}
+
+.person-diss-link:hover {
+  color: var(--teal-dark);
+  text-decoration: underline;
 }
 
 .person-pos-item {
@@ -1247,6 +1261,18 @@ h3 {
   display: flex;
   flex-wrap: wrap;
   gap: 0.45rem;
+}
+
+.chip-link-teal {
+  background: var(--teal-soft);
+  border-color: rgba(42, 140, 120, 0.28);
+  color: var(--teal-dark);
+}
+
+.chip-link-teal:hover {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #FFFFFF;
 }
 
 .alumni-names-wrap {

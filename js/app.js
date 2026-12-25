@@ -615,6 +615,11 @@ function renderResearch() {
    ========================================================================== */
 function renderPersonLinks(p) {
   const links = [];
+  if (p.dissertationPdfUrl) {
+    links.push(`<a href="${esc(p.dissertationPdfUrl)}" target="_blank" rel="noopener noreferrer" class="chip-link chip-link-teal">Dissertation PDF ↗</a>`);
+  } else if (p.dissertationUrl) {
+    links.push(`<a href="${esc(p.dissertationUrl)}" target="_blank" rel="noopener noreferrer" class="chip-link chip-link-teal">TTU Dissertation ↗</a>`);
+  }
   if (p.googleScholar) {
     links.push(`<a href="${esc(p.googleScholar)}" target="_blank" rel="noopener noreferrer" class="chip-link">Google Scholar ↗</a>`);
   }
@@ -628,6 +633,21 @@ function renderPersonLinks(p) {
     links.push(`<a href="${esc(p.orcid)}" target="_blank" rel="noopener noreferrer" class="chip-link">ORCID ↗</a>`);
   }
   return links.length ? `<div class="person-links">${links.join('')}</div>` : '';
+}
+
+function renderPersonDissertation(p) {
+  if (!p.dissertationTitle && !p.dissertationUrl) return '';
+  const targetUrl = p.dissertationUrl || p.dissertationPdfUrl;
+  return `
+    <div class="person-dissertation">
+      <p class="person-pos-item">
+        <span class="person-pos-label">TTU Dissertation</span>
+        ${targetUrl
+          ? `<a href="${esc(targetUrl)}" target="_blank" rel="noopener noreferrer" class="person-diss-link">${esc(p.dissertationTitle || 'View dissertation at Texas Tech University')} ↗</a>`
+          : esc(p.dissertationTitle)}
+      </p>
+    </div>
+  `;
 }
 
 function renderPersonPositions(p) {
@@ -709,6 +729,7 @@ function renderPeople() {
                   <div class="person-name">${esc(a.name)}</div>
                   <div class="person-role">Ph.D. ${esc(a.graduated)} · ${esc(a.role)}</div>
                   <p class="person-focus">${esc(a.focus)}</p>
+                  ${renderPersonDissertation(a)}
                   ${renderPersonPositions(a)}
                   ${renderPersonLinks(a)}
                 </article>
