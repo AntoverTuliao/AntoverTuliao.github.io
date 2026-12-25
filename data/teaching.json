@@ -1,0 +1,143 @@
+{
+  "philosophy": {
+    "headline": "Building analytical confidence and clinical rigor.",
+    "paragraphs": [
+      "My teaching bridges two complementary commitments: equipping students to think critically and empathetically about addiction, health behaviors, and health disparities, while giving them the quantitative and methodological fluency to evaluate and generate rigorous evidence on their own.",
+      "Across undergraduate foundation courses and doctoral quantitative seminars, I emphasize applied problem-solving—moving beyond formulas and textbook definitions to real datasets, psychometric scale evaluation, transparent open-science workflows, and clinically meaningful interpretation."
+    ],
+    "award": {
+      "year": "2020",
+      "title": "Recognition for Undergraduate Research Mentorship",
+      "org": "Texas Tech University · Mortarboard Apple Polishing"
+    }
+  },
+  "graduateCourses": [
+    {
+      "code": "ADRS 6342",
+      "title": "Advanced Topics: Multilevel Models",
+      "level": "Graduate · Quantitative Sequence",
+      "terms": "Spring 2023, Fall 2023, Fall 2024",
+      "description": "Hierarchical linear and longitudinal modeling for nested behavioral health, dyadic, and intensive longitudinal (daily diary / EMA) datasets."
+    },
+    {
+      "code": "ADRS 6342",
+      "title": "Advanced Topics: General Linear Models",
+      "level": "Graduate · Quantitative Sequence",
+      "terms": "Spring 2024, Spring 2025",
+      "description": "Foundations of linear regression, moderation, mediation, interaction probing, and regression diagnostics in addiction and behavioral sciences."
+    },
+    {
+      "code": "ADRS 6342",
+      "title": "Advanced Topics: Generalized Linear Models",
+      "level": "Graduate · Quantitative Sequence",
+      "terms": "Summer 2023",
+      "description": "Modeling non-normal behavioral outcomes—including logistic, count (Poisson/negative binomial), and zero-inflated models common in substance use data."
+    },
+    {
+      "code": "ADRS 6342",
+      "title": "Advanced Topics: Instrument and Survey Design",
+      "level": "Graduate · Psychometrics",
+      "terms": "Summer 2020, Fall 2022",
+      "description": "Scale construction, item writing, reliability, factor analysis (EFA/CFA), and cross-cultural measurement invariance testing."
+    },
+    {
+      "code": "ADRS 6342",
+      "title": "Advanced Topics: Literature Reviews",
+      "level": "Graduate · Research Methods",
+      "terms": "Fall 2026",
+      "description": "Designing and executing systematic, scoping, and narrative reviews with transparent search protocols and synthesis frameworks."
+    },
+    {
+      "code": "ADRS 6395",
+      "title": "Research Practicum",
+      "level": "Graduate · Mentored Research",
+      "terms": "Summer 2023",
+      "description": "Hands-on research execution, study design, quantitative analysis, and manuscript preparation for peer-reviewed publication."
+    },
+    {
+      "code": "ADRS 5310",
+      "title": "Issues of Addiction and Recovery",
+      "level": "Graduate · Core Seminar",
+      "terms": "Fall 2019 – Fall 2026",
+      "description": "Contemporary biopsychosocial, cultural, clinical, and policy issues shaping substance use disorders, treatment systems, and recovery."
+    }
+  ],
+  "undergraduateCourses": [
+    {
+      "code": "ADRS 4324",
+      "title": "Assessment and Testing in Addiction Recovery",
+      "terms": "Spring 2022 – Spring 2026",
+      "description": "Evidence-based screening, clinical interviewing, psychometric evaluation, and diagnostic assessment in substance use and co-occurring care."
+    },
+    {
+      "code": "ADRS 4325",
+      "title": "Treatment of Addictive Disorders",
+      "terms": "Spring 2018",
+      "description": "Empirically supported psychosocial and pharmacological treatments, harm reduction, and recovery-oriented systems of care."
+    },
+    {
+      "code": "ADRS 3325",
+      "title": "Family Dynamics of Addiction and Recovery",
+      "terms": "Spring 2019, 2020, 2021",
+      "description": "Interpersonal, developmental, and systemic family processes surrounding substance use, caregiving, and long-term recovery."
+    },
+    {
+      "code": "ADRS 2310",
+      "title": "Understanding Alcohol, Drugs, and Addictive Behaviors",
+      "terms": "Fall 2017 – Spring 2022 (~170+ students)",
+      "description": "Large-enrollment foundational course covering pharmacology, psychological mechanisms, behavioral risk, stigma, and public health perspectives."
+    }
+  ],
+  "priorTeaching": [
+    {
+      "institution": "University of Nebraska–Lincoln (Psychology)",
+      "courses": "Health Psychology (PSYC 428), Psychology of Personality (PSYC 287), Guest Lectures on Substance Use Disorders & Filipino Culture"
+    },
+    {
+      "institution": "Ateneo de Manila University (Philippines · Psychology)",
+      "courses": "Psychological Measurement & Theory (PSYC 105), Fundamental Statistics (PSYC 102), Introduction to Psychology (PSYC 101), Quantitative Methods I (TA)"
+    },
+    {
+      "institution": "Miriam College (Philippines · Psychology)",
+      "courses": "Psychological Testing and Assessment, Undergraduate Honors Research Supervision"
+    }
+  ],
+  "workshopsAndConsulting": {
+    "intro": "Alongside university instruction, Dr. Tuliao leads applied quantitative workshops and provides methodological, psychometric, and behavioral health research consultation for academic teams, clinical agencies, and community organizations.",
+    "pastWorkshops": [
+      {
+        "date": "February 2021",
+        "title": "Quantitative Research Designs: A Crash Course in Creating Your Research Design",
+        "venue": "Psychological Association of the Philippines"
+      },
+      {
+        "date": "February 2021",
+        "title": "Addiction Sciences: Unexplored Frontiers and Gaps in the Literature",
+        "venue": "Psychological Association of the Philippines"
+      },
+      {
+        "date": "July 2015",
+        "title": "An Introduction to Mplus (3-Day Intensive Statistical Workshop)",
+        "venue": "Ateneo de Manila University · ~40 faculty & graduate students (GLM, path analysis, EFA/CFA, mediation/moderation, multigroup & multilevel modeling)"
+      }
+    ],
+    "consultingAreas": [
+      {
+        "title": "Quantitative & Multilevel Modeling",
+        "detail": "General/generalized linear models, multilevel and longitudinal models, moderated mediation, and path/structural equation modeling (R, Mplus, SPSS)."
+      },
+      {
+        "title": "Psychometrics & Cross-Cultural Measurement",
+        "detail": "Scale development, exploratory and confirmatory factor analysis, bifactor models, and measurement invariance testing across diverse populations."
+      },
+      {
+        "title": "Study Design & Evidence Synthesis",
+        "detail": "Clinical/community intervention design, feasibility/acceptability evaluation, scoping and systematic review methodology, and grant statistical power planning."
+      },
+      {
+        "title": "Culturally Adapted SUD & Behavioral Health Programs",
+        "detail": "Consulting on implementation frameworks (e.g., CFIR), stigma reduction, rural counselor workforce pathways, and community-based addiction services."
+      }
+    ]
+  }
+}

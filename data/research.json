@@ -1,0 +1,170 @@
+{
+  "overview": "Research in the ARCH Lab examines how behavioral, social, and cultural determinants shape substance use, behavioral risk, and disparities in healthcare access. Across all four pillars, we apply rigorous quantitative, psychometric, and mixed-methods designs to identify modifiable mechanisms and inform scalable, culturally responsive interventions.",
+  "pillars": [
+    {
+      "number": "01",
+      "id": "substance-use",
+      "title": "Substance Use & Addictive Behaviors",
+      "shortTitle": "Substance Use",
+      "image": "assets/images/pillar-substance.jpg",
+      "summary": "Examining alcohol, tobacco/e-cigarette, cannabis, and drug use trajectories through social norms, interpersonal communication, outcome expectancies, and collegiate recovery capital.",
+      "questions": [
+        "How do perceived norms, social network structure, and interpersonal communication drive e-cigarette and alcohol use among young adults?",
+        "What interpersonal and structural factors sustain recovery capital and client satisfaction in collegiate recovery communities?",
+        "How do expectancies, impulsivity facets, and drinking contexts shape acute substance-related consequences?"
+      ],
+      "tags": ["Alcohol & Vaping", "Social Networks & Norms", "Collegiate Recovery", "Outcome Expectancies"]
+    },
+    {
+      "number": "02",
+      "id": "culture-disparities",
+      "title": "Culture, Minority Stress & Health Disparities",
+      "shortTitle": "Culture & Disparities",
+      "image": "assets/images/pillar-culture.jpg",
+      "summary": "Investigating how cultural norms, racial/ethnic context, and sexual/gender minority stress shape mental health, substance use expression, and disparities across U.S., Filipinx/a/o, and international populations.",
+      "questions": [
+        "How do cultural constructs such as hiya (loss of face), stigma, and self-construal alter symptom expression and help-seeking between U.S. and Philippine samples?",
+        "How do sexual orientation and gender identity (SOGI) microaggressions and intraminority stress contribute to substance use disparities?",
+        "How can evidence-based substance use interventions be culturally adapted for Filipinx/a/o Americans and underserved rural communities?"
+      ],
+      "tags": ["Cross-Cultural Psychology", "Filipinx/a/o Health", "LGBTQ+ Minority Stress", "Global Health"]
+    },
+    {
+      "number": "03",
+      "id": "access-stigma",
+      "title": "Help-Seeking, Stigma & Care Access",
+      "shortTitle": "Access & Implementation",
+      "image": "assets/images/pillar-access.jpg",
+      "summary": "Mapping barriers and facilitators to behavioral health and substance use treatment—from public and private stigma to provider search, Medication-Assisted Treatment (MAT), and workforce implementation.",
+      "questions": [
+        "What public, private, and organizational barriers impede uptake of Medication-Assisted Treatment (MAT) and evidence-based care?",
+        "How do individuals search for, evaluate, and select mental health and addiction professionals under real-world cognitive burden?",
+        "What training and implementation supports empower Licensed Chemical Dependency Counselors (LCDCs) and community workers in rural and low-resource settings?"
+      ],
+      "tags": ["Stigma & Help-Seeking", "MAT Implementation", "LCDC Workforce", "Community-Based Care"]
+    },
+    {
+      "number": "04",
+      "id": "risk-harm-reduction",
+      "title": "Behavioral Risk & Harm Reduction",
+      "shortTitle": "Risk & Harm Reduction",
+      "image": "assets/images/pillar-protective.jpg",
+      "summary": "Understanding co-occurring behavioral risks—including alcohol-involved sexual risk, sexual victimization, trauma, and aggression—and evaluating protective behavioral strategies and digital interventions.",
+      "questions": [
+        "How do alcohol use severity, trauma history, dissociation, and contextual cues alter sexual risk perception and protective behavioral intentions?",
+        "When and for whom do Protective Behavioral Strategies (PBS) buffer the link between impulsivity, heavy drinking, and risky sexual behavior?",
+        "How can telehealth, text-messaging, mobile apps, and virtual reality (VR) expand low-barrier harm reduction and prevention?"
+      ],
+      "tags": ["Protective Behavioral Strategies", "Sexual Risk & Victimization", "Trauma & Emotion Regulation", "Digital & VR Interventions"]
+    }
+  ],
+  "methodsCore": {
+    "title": "Cross-Cutting Core: Quantitative Methods & Psychometric Science",
+    "description": "Every pillar in the ARCH Lab is anchored by methodological rigor: multilevel modeling, egocentric social network analysis, structural equation and latent variable modeling, cross-cultural measurement invariance testing, and psychometric scale development."
+  },
+  "grants": [
+    {
+      "period": "2024",
+      "status": "Funded · Internal",
+      "title": "Barriers and Facilitators in Conducting Evidence-Based Treatment and Practice among Licensed Chemical Dependency Counselors in Texas",
+      "funder": "TTU College of Health and Human Sciences Seed Grant",
+      "role": "Principal Investigator",
+      "amount": "$7,500"
+    },
+    {
+      "period": "2023",
+      "status": "Funded · Collaborative",
+      "title": "Somatic Avatar Emotional Processing Treatment Development for People Recovering from Substance Use Disorders",
+      "funder": "University of Nebraska–Lincoln · Rural Drug Addiction Research Center (RDARC)",
+      "role": "Co-Investigator (PI: Dennis E. McChargue, Ph.D.)",
+      "amount": "$75,000"
+    },
+    {
+      "period": "2022 – 2023",
+      "status": "Funded · Extramural",
+      "title": "Psychotherapeutic Work With Filipinx/a/o Americans with Substance Use Issues: Voices from Filipinx/a/o Mental Health Professionals and Individuals in Recovery",
+      "funder": "Society of Addiction Psychology (APA Div. 50) — Early Career Psychologist Grant",
+      "role": "Principal Investigator",
+      "amount": "$5,000"
+    },
+    {
+      "period": "2022",
+      "status": "Funded · Internal",
+      "title": "Examining the Impact of Sexual Orientation and Gender Identity Microaggression on Substance Use and Abuse Using Daily Diary Method",
+      "funder": "Texas Tech University Faculty Research & Support for Diversity Grant",
+      "role": "Principal Investigator",
+      "amount": "$10,000"
+    },
+    {
+      "period": "2019 – Present",
+      "status": "Engaged Scholarship",
+      "title": "USAID RenewHealth: Expanding Access to Culturally Appropriate Community-Based Drug Rehabilitation in the Philippines",
+      "funder": "USAID RenewHealth & Local Government Units (Philippines)",
+      "role": "Research Collaborator",
+      "amount": "Multi-site Community Initiative"
+    },
+    {
+      "period": "2018 – 2021",
+      "status": "Funded · Extramural",
+      "title": "Team Effort: Student Athletes as Advocates for Safer Drinking Strategies and Accurate Beliefs about Alcohol Use",
+      "funder": "National Collegiate Athletic Association (NCAA) CHOICES Alcohol Education Grant",
+      "role": "Principal Investigator",
+      "amount": "$30,000"
+    }
+  ],
+  "measuresAndSyntax": {
+    "intro": "In support of open, transparent, and reproducible behavioral science, the ARCH Lab shares validated psychometric scales, cross-cultural instrument adaptations, and annotated analytical syntax (R, Mplus, and SPSS) from our research and graduate methods courses.",
+    "items": [
+      {
+        "title": "Stigma Towards Substance Users Scale (SSUS)",
+        "type": "Psychometric Measure",
+        "languages": "English",
+        "citation": "Tuliao & Holyoak (2020), The American Journal of Drug and Alcohol Abuse",
+        "doi": "https://doi.org/10.1080/00952990.2019.1658198",
+        "summary": "Validated measure assessing perceived and personal stigma toward individuals with substance use disorders within a help-seeking nomological network.",
+        "fileStatus": "Request / Upload PDF",
+        "fileUrl": ""
+      },
+      {
+        "title": "Sexual Orientation & Gender Identity Microaggression Scales — Perpetration Version (SOMS-P & GIMS-P)",
+        "type": "Psychometric Measure",
+        "languages": "English",
+        "citation": "Botor & Tuliao (2025), Journal of Homosexuality",
+        "doi": "https://doi.org/10.1080/00918369.2024.2381525",
+        "summary": "Psychometrically validated instruments measuring propensity to perpetrate microaggressions toward sexually- and gender-diverse individuals.",
+        "fileStatus": "Request / Upload PDF",
+        "fileUrl": ""
+      },
+      {
+        "title": "Inventory of Attitudes Towards Mental Health Services (IAMHS) — English & Filipino Versions",
+        "type": "Cross-Cultural Adaptation",
+        "languages": "English & Filipino",
+        "citation": "Tuliao, Hechanova, & Velasquez (2019), Asia Pacific Journal of Counselling and Psychotherapy",
+        "doi": "https://doi.org/10.1080/21507686.2018.1552880",
+        "summary": "Factor structure, translation equivalence, and psychometric properties of the Filipino-adapted IAMHS for cross-cultural help-seeking research.",
+        "fileStatus": "Request / Upload PDF",
+        "fileUrl": ""
+      },
+      {
+        "title": "Injunctive Norms of Intoxicated Behaviors Scale (INIBS)",
+        "type": "Measure Under Review",
+        "languages": "English",
+        "citation": "Tuliao, Awua, Mullet, Soloski, Bradshaw, & Park (under review)",
+        "doi": "",
+        "summary": "Newly developed scale assessing perceived social approval of intoxicated behaviors and links to alcohol-related harm and protective strategies.",
+        "fileStatus": "Available Upon Request",
+        "fileUrl": ""
+      },
+      {
+        "title": "Multilevel, Measurement Invariance & Latent Variable Modeling Syntax",
+        "type": "Analytical Syntax (Mplus / R)",
+        "languages": "Mplus · R",
+        "citation": "ARCH Lab Quantitative Methods & Graduate Teaching Sequence",
+        "doi": "",
+        "summary": "Annotated code templates for multigroup CFA measurement invariance, moderated mediation, bifactor modeling, and multilevel regression.",
+        "fileStatus": "Upload Syntax Pack",
+        "fileUrl": ""
+      }
+    ]
+  }
+}

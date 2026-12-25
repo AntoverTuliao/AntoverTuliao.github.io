@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 140" width="512" height="448" role="img" aria-label="ARCH Lab emblem">
+
+  <!-- Outer symmetrical bell-curve arch -->
+  <path d="M 14 124 C 36 124, 46 98, 56 64 C 65 34, 71 14, 80 14 C 89 14, 95 34, 104 64 C 114 98, 124 124, 146 124"
+        fill="none" stroke="#162A45" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Left & right closed base footings connecting bell tails to arch piers -->
+  <path d="M 14 124 L 46 124 L 46 93"
+        fill="none" stroke="#162A45" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 146 124 L 114 124 L 114 93"
+        fill="none" stroke="#162A45" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Inner semicircular architectural arch bridge -->
+  <path d="M 46 93 C 46 66, 61 52, 80 52 C 99 52, 114 66, 114 93"
+        fill="none" stroke="#162A45" stroke-width="6.5" stroke-linecap="round"/>
+  <!-- Three vertical data bars nested symmetrically inside the arch -->
+  <rect x="57" y="84" width="11" height="40" rx="1.5" fill="#3B6E8C"/>
+  <rect x="74.5" y="70" width="11" height="54" rx="1.5" fill="#3B6E8C"/>
+  <rect x="92" y="84" width="11" height="40" rx="1.5" fill="#2A8C78"/>
+
+</svg>

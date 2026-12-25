@@ -1,0 +1,154 @@
+{
+  "pi": {
+    "name": "Antover P. Tuliao, Ph.D., L.P.",
+    "role": "Principal Investigator · Associate Professor & Kitty Harris Endowed Professor",
+    "photo": "assets/images/antover-tuliao.jpg",
+    "email": "Antover.Tuliao@ttu.edu",
+    "bio": "Clinical psychologist and quantitative methodologist specializing in addiction, behavioral risk, cross-cultural health disparities, stigma, and psychometric measurement. Ph.D., University of Nebraska–Lincoln; Predoctoral Internship, University of Washington School of Medicine."
+  },
+  "currentGradStudents": [
+    {
+      "name": "Maria Veronica Felipe",
+      "role": "Ph.D. Candidate",
+      "expected": "Expected Summer 2026",
+      "focus": "Implementation science, Theoretical Domains Framework in substance use services, and culturally responsive Filipinx/a/o behavioral health."
+    },
+    {
+      "name": "MariePearl Agordzo",
+      "role": "Ph.D. Candidate",
+      "expected": "Expected Summer 2026",
+      "focus": "Injunctive drinking norms, self-construal, drinking civility, e-cigarette social influence, and collegiate recovery capital."
+    },
+    {
+      "name": "Darian A. Lopez",
+      "role": "Ph.D. Candidate",
+      "expected": "Expected Summer 2026",
+      "focus": "Intraminority stress psychometrics in LGB communities, collegiate recovery satisfaction, early trauma, and alcohol-related risk."
+    },
+    {
+      "name": "Israel O. Ayenigbara",
+      "role": "Ph.D. Candidate",
+      "expected": "Expected Summer 2026",
+      "focus": "Social media exposure and cannabis motives, collegiate recovery capital, and protective behavioral strategies among young adults."
+    },
+    {
+      "name": "Angela Lorraine Cunanan",
+      "role": "Ph.D. Student",
+      "expected": "Expected Summer 2027",
+      "focus": "Addictive disorders, health behaviors, and culturally informed prevention and treatment processes."
+    },
+    {
+      "name": "Natalie Fornieri",
+      "role": "Ph.D. Student",
+      "expected": "Expected Summer 2028",
+      "focus": "Substance use behaviors, behavioral risk factors, and evidence-based addiction recovery."
+    }
+  ],
+  "doctoralAlumni": [
+    {
+      "name": "Queen E. Adeyemo, Ph.D.",
+      "graduated": "August 2026",
+      "role": "Dissertation Advisee (Chair)",
+      "focus": "Sexual victimization risk perception, rape myth acceptance, alcohol-involved sexual risk, and protective behavioral intentions."
+    },
+    {
+      "name": "Lilian Ohene, Ph.D.",
+      "graduated": "August 2025",
+      "role": "Dissertation Advisee (Chair)",
+      "focus": "Partner influence, trait impulsivity, alcohol-related protective behavioral strategies, and sexual risk behaviors."
+    },
+    {
+      "name": "Nephtaly J. B. Botor, Ph.D.",
+      "graduated": "August 2024",
+      "role": "Dissertation Advisee (Chair)",
+      "focus": "Sexual orientation and gender identity (SOGI) microaggressions, scale development (SOMS-P / GIMS-P), alcohol severity, and minority stress."
+    },
+    {
+      "name": "Joshua Awua, Ph.D.",
+      "graduated": "August 2024",
+      "role": "Dissertation Advisee (Chair) · Research Assistant Professor, UNL RDARC",
+      "focus": "Social networks, perceived norms, e-cigarette use, collegiate recovery, and virtual reality digital therapeutics."
+    },
+    {
+      "name": "Natira D. (Staats) Mullet, Ph.D.",
+      "graduated": "August 2020",
+      "role": "Dissertation Advisee (Chair)",
+      "focus": "Early trauma, emotion dysregulation, alcohol-involved sexual victimization, and brief text-messaging interventions."
+    }
+  ],
+  "pastGradLabMembers": [
+    "Lauren E. Lewis",
+    "Lindsay G. Hawkins",
+    "Danielle Lauricella",
+    "Derek Holyoak"
+  ],
+  "undergradAlumni": [
+    "Claire Babcock", "Marshall Bergman", "Jack Benner", "Quiana Diaz",
+    "Dmitra Kentera", "Alliyah Vedder", "Tiana Hammock", "Robert Huddleston",
+    "Bai Shairadeen Nur", "Ariel Kenika Marpa", "Caitlin Reyes",
+    "Anthony Inyang (Pi2 Scholar)", "Cynthia Okeke (Pi2 Scholar)",
+    "Justin North-Olague", "Marisa Weerts", "Travis Gudenrath", "Kimberly McGuire",
+    "Jane Gehrig", "Priya Raju", "Megan Daniels", "Princess Olanrewaju",
+    "Mia Spector", "Kelsey White", "Krayah Langford", "Max Bugner", "Doak Smith", "Leanne Sandridge"
+  ],
+  "partnerships": [
+    {
+      "region": "United States Academic Partners",
+      "summary": "Long-standing research collaborations spanning experimental psychopathology, rural addiction science, social network analysis, and clinical intervention development.",
+      "partners": [
+        {
+          "institution": "University of Nebraska–Lincoln & Rural Drug Addiction Research Center (RDARC)",
+          "detail": "Collaborative research on brief alcohol interventions, virtual reality/somatic avatar recovery treatments, sexual risk, and rural substance use with Dr. Dennis E. McChargue, Dr. Joshua Awua, and colleagues."
+        },
+        {
+          "institution": "Texas Tech University · CFAS & Center for Collegiate Recovery Communities",
+          "detail": "Interdisciplinary addiction and recovery research across behavioral addictions, recovery capital, and Medication-Assisted Treatment perceptions with Dr. Devin J. Mills, Dr. Jon R. Webb, Dr. Melissa Munn-Chernoff, and colleagues."
+        },
+        {
+          "institution": "University of Texas at Arlington & Brown University Collaborators",
+          "detail": "Multi-institution social network and e-cigarette/alcohol research examining interpersonal communication, perceived norms, and digital therapeutics."
+        },
+        {
+          "institution": "University of Washington School of Medicine & Creighton University",
+          "detail": "Cross-institutional scholarship on college behavioral risk, trauma, dissociation, and clinical substance use interventions."
+        }
+      ]
+    },
+    {
+      "region": "Philippine & Global Cross-Cultural Partners",
+      "summary": "Over 15 years of sustained collaborative science in the Philippines advancing community-based drug rehabilitation, digital mental health, and cross-cultural measurement.",
+      "partners": [
+        {
+          "institution": "Ateneo de Manila University (Quezon City, Philippines)",
+          "detail": "Co-developing and evaluating culturally grounded community drug rehabilitation programs, mobile/video mental health interventions, and cross-cultural psychometric scales with Dr. Ma. Regina Hechanova and colleagues."
+        },
+        {
+          "institution": "USAID RenewHealth & Philippine Local Government Units (LGUs)",
+          "detail": "Engaged scholarship expanding access to evidence-based, community-based substance use recovery programs across local Philippine communities."
+        },
+        {
+          "institution": "University of the Philippines Visayas",
+          "detail": "Cross-cultural comparative research on alcohol use, alexithymia, trauma, and sexual risk across U.S. and Philippine young adult populations with Dr. Bernice Vania Landoy Mamauag."
+        }
+      ]
+    },
+    {
+      "region": "Community, Workforce & Practice Partners",
+      "summary": "Translating behavioral health research directly into local prevention, collegiate recovery, and counselor workforce capacity across West Texas.",
+      "partners": [
+        {
+          "institution": "Texas Licensed Chemical Dependency Counselors (LCDC) & Rural Providers",
+          "detail": "Investigating implementation barriers, training pathways, and practical supports for delivering evidence-based SUD care across rural Texas."
+        },
+        {
+          "institution": "City of Lubbock & TTU Mental Health Initiative — Lubbock Medication Cleanout",
+          "detail": "Ongoing community outreach partnership promoting safe medication disposal and local substance-related harm prevention (2021–Present)."
+        },
+        {
+          "institution": "NCAA CHOICES & Texas Tech Athletics (Team Effort)",
+          "detail": "Peer-led alcohol education and safer drinking strategies initiative engaging student athletes as campus prevention advocates."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "join": {
+    "cycleBanner": {
+      "status": "Fall 2028 Admissions",
+      "headline": "Dr. Tuliao plans to accept new Ph.D. students for Fall 2028.",
+      "detail": "Our Fall 2027 admissions cycle is already complete. Prospective Ph.D. applicants targeting Fall 2028 in Texas Tech University's Addictive Disorders and Recovery Studies (ADRS) program are welcome to explore our work and reach out in late summer or fall 2027."
+    },
+    "pathways": [
+      {
+        "role": "Prospective Ph.D. Students (Fall 2028)",
+        "summary": "Doctoral students in the ARCH Lab receive intensive mentorship across research design, quantitative modeling, scientific writing, conference dissemination, and grant development.",
+        "steps": [
+          "Review our four research pillars and recent 2024–2026 publications to confirm alignment with your scholarly goals.",
+          "Prepare a brief email introducing your research interests, relevant research/clinical/quantitative experience, and a current CV.",
+          "Apply formally through the Texas Tech University Department of Community, Family, and Addiction Sciences (ADRS Ph.D. Program) and list Dr. Antover Tuliao as your desired mentor."
+        ]
+      },
+      {
+        "role": "Undergraduate Research Assistants (TTU)",
+        "summary": "Motivated TTU undergraduates gain hands-on training in literature synthesis, survey design, data management, and conference poster presentations (including TTU Pi2 and Undergraduate Research Conference opportunities).",
+        "steps": [
+          "A minimum 2-semester commitment (6–9 hours/week) is strongly encouraged so you can build meaningful skills and co-authorship opportunities.",
+          "Email Dr. Tuliao with your major, expected graduation date, unofficial transcript or resume, and a short paragraph on what draws you to the ARCH Lab."
+        ]
+      },
+      {
+        "role": "Visiting Scholars & Research Collaborators",
+        "summary": "We welcome cross-institutional partnerships across addiction science, cross-cultural behavioral health, psychometric validation, and community-engaged implementation.",
+        "steps": [
+          "Use the Connect form or email Antover.Tuliao@ttu.edu with a brief overview of your project, dataset, or grant concept."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Should I email Dr. Tuliao before applying for Fall 2028?",
+        "a": "Yes—sending a concise introductory email with your CV and 2–3 sentences describing how your interests connect to the ARCH Lab is welcome in late summer or early fall 2027 prior to the application deadline."
+      },
+      {
+        "q": "Do I need advanced statistics experience before joining the lab?",
+        "a": "No prior mastery of Mplus or R is required, though curiosity and openness to developing strong quantitative and methodological skills are essential. Many students build those skills through our lab meetings and graduate quantitative courses."
+      },
+      {
+        "q": "Can I pursue clinical interests or work with diverse/international populations?",
+        "a": "Absolutely. While our doctoral program is in Addictive Disorders and Recovery Studies (rather than an APA clinical licensure track), our research directly addresses clinical treatment barriers, cross-cultural adaptation, LGBTQ+ minority stress, and real-world care delivery."
+      },
+      {
+        "q": "Are Fall 2027 doctoral spots still open?",
+        "a": "No—the Fall 2027 admissions process is complete. Our next recruitment window for incoming Ph.D. students will be for Fall 2028."
+      }
+    ]
+  },
+  "manual": {
+    "intro": "Inspired by open-science lab guides across psychological science, the ARCH Lab Guide outlines our core values, mentorship expectations, authorship principles, and commitment to rigorous, inclusive scholarship.",
+    "sections": [
+      {
+        "number": "01",
+        "title": "Mission & Non-Stigmatizing Science",
+        "points": [
+          "We study substance use, behavioral risk, and health disparities with scientific rigor and deep respect for lived experience—using person-first, non-stigmatizing language in all manuscripts, talks, and community engagement.",
+          "Our goal is research that matters outside the journal page: reducing barriers to care, strengthening community recovery systems, and building equitable behavioral health interventions."
+        ]
+      },
+      {
+        "number": "02",
+        "title": "Belonging & Inclusive Research Culture",
+        "points": [
+          "The ARCH Lab is committed to cultivating a respectful, welcoming training environment for scholars of all racial, ethnic, cultural, national, socioeconomic, religious, sexual orientation, gender identity, and disability backgrounds.",
+          "Diverse perspectives sharpen scientific questions, improve measurement validity, and make our translational work stronger."
+        ]
+      },
+      {
+        "number": "03",
+        "title": "Mentorship & Mutual Expectations",
+        "points": [
+          "What trainees can expect from Dr. Tuliao: regular structured mentorship, constructive and timely manuscript feedback, dedicated quantitative training, active sponsorship for fellowships/awards, and support for diverse career trajectories (academic, clinical, policy, or applied).",
+          "What the lab expects from trainees: intellectual curiosity, clear communication when roadblocks arise, reliability with deadlines and team commitments, ethical data stewardship, and collegial peer support."
+        ]
+      },
+      {
+        "number": "04",
+        "title": "Authorship & Credit Transparency",
+        "points": [
+          "Authorship order is discussed early and transparently at project launch, following APA and CRediT contributor standards.",
+          "Graduate and undergraduate trainees are actively encouraged and mentored to lead first-author peer-reviewed papers and national conference presentations—reflected in the high rate of student-led publications across the lab."
+        ]
+      },
+      {
+        "number": "05",
+        "title": "Open, Reproducible & Ethical Research",
+        "points": [
+          "We prioritize clean, documented analytical syntax (R / Mplus), rigorous psychometric checking, transparent reporting of null and unexpected findings, and strict IRB & participant privacy compliance.",
+          "Where ethically appropriate, we share validated measures, analysis code, and plain-language takeaways to accelerate cumulative behavioral health science."
+        ]
+      }
+    ]
+  }
+}
