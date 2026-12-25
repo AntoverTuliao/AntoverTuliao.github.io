@@ -27,7 +27,10 @@
         "Quantitative Methods & Psychometrics"
       ],
       "featured": false,
-      "id": "pub-001"
+      "id": "pub-001",
+      "pdfUrl": "assets/pdfs/59_Lopez_2026_Author_Revision_R2_Figure.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Revision PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -47,7 +50,10 @@
         "Quantitative Methods & Psychometrics"
       ],
       "featured": false,
-      "id": "pub-002"
+      "id": "pub-002",
+      "pdfUrl": "assets/pdfs/58_Awua_2026_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -67,7 +73,10 @@
         "Substance-Related Behavioral Risks & Harm Reduction"
       ],
       "featured": false,
-      "id": "pub-003"
+      "id": "pub-003",
+      "pdfUrl": "assets/pdfs/57_Adeyemo_2026_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -86,7 +95,10 @@
         "Help-Seeking, Stigma, Treatment & Recovery Systems"
       ],
       "featured": true,
-      "id": "pub-004"
+      "id": "pub-004",
+      "pdfUrl": "assets/pdfs/56_Lopez_2026_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -106,7 +118,10 @@
         "Substance-Related Behavioral Risks & Harm Reduction"
       ],
       "featured": false,
-      "id": "pub-005"
+      "id": "pub-005",
+      "pdfUrl": "assets/pdfs/55_Ohene_2026_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -126,7 +141,10 @@
         "Substance-Related Behavioral Risks & Harm Reduction"
       ],
       "featured": false,
-      "id": "pub-006"
+      "id": "pub-006",
+      "pdfUrl": "assets/pdfs/54_Ohene_2026_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -145,7 +163,11 @@
         "Etiology & Risk Factors for Substance Use"
       ],
       "featured": false,
-      "id": "pub-007"
+      "id": "pub-007",
+      "pdfUrl": "assets/pdfs/53_Awua_2026_Outcome_Expectancies_AAM.pdf",
+      "pdfType": "Accepted Manuscript",
+      "pdfLabel": "Accepted Manuscript (AAM)",
+      "pdfCredit": "This is an Accepted Manuscript of an article published by Taylor & Francis in Journal of American College Health on February 24, 2026, available at https://doi.org/10.1080/07448481.2026.2630041."
     },
     {
       "category": "Peer-Reviewed Article",
@@ -165,7 +187,10 @@
         "Culture, Minority Stress & Health Disparities"
       ],
       "featured": false,
-      "id": "pub-008"
+      "id": "pub-008",
+      "pdfUrl": "assets/pdfs/52_Botor_2026_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -186,7 +211,10 @@
         "Quantitative Methods & Psychometrics"
       ],
       "featured": false,
-      "id": "pub-009"
+      "id": "pub-009",
+      "pdfUrl": "assets/pdfs/51_Boye_2026_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -206,7 +234,10 @@
         "Substance-Related Behavioral Risks & Harm Reduction"
       ],
       "featured": false,
-      "id": "pub-010"
+      "id": "pub-010",
+      "pdfUrl": "assets/pdfs/50_Agordzo_2026_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -225,7 +256,11 @@
         "Etiology & Risk Factors for Substance Use"
       ],
       "featured": false,
-      "id": "pub-011"
+      "id": "pub-011",
+      "pdfUrl": "assets/pdfs/49_Awua_2025_Social_Achievement_Goals_AAM.pdf",
+      "pdfType": "Accepted Manuscript",
+      "pdfLabel": "Accepted Manuscript (AAM)",
+      "pdfCredit": "This is an Accepted Manuscript of an article published by Taylor & Francis in Substance Use & Misuse on May 15, 2025, available at https://doi.org/10.1080/10826084.2025.2505143."
     },
     {
       "category": "Peer-Reviewed Article",
@@ -245,7 +280,10 @@
         "Quantitative Methods & Psychometrics"
       ],
       "featured": false,
-      "id": "pub-012"
+      "id": "pub-012",
+      "pdfUrl": "assets/pdfs/48_Botor_2025_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -264,7 +302,11 @@
         "Etiology & Risk Factors for Substance Use"
       ],
       "featured": false,
-      "id": "pub-013"
+      "id": "pub-013",
+      "pdfUrl": "assets/pdfs/47_Awua_2025_Social_Network_Size_AAM.pdf",
+      "pdfType": "Accepted Manuscript",
+      "pdfLabel": "Accepted Manuscript (AAM)",
+      "pdfCredit": "This is an Accepted Manuscript of an article published by Taylor & Francis in Addiction Research & Theory on June 11, 2025, available at https://doi.org/10.1080/16066359.2025.2514212."
     },
     {
       "category": "Peer-Reviewed Article",
@@ -284,7 +326,10 @@
         "Culture, Minority Stress & Health Disparities"
       ],
       "featured": false,
-      "id": "pub-014"
+      "id": "pub-014",
+      "pdfUrl": "assets/pdfs/46_Labastilla_2025_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -304,7 +349,10 @@
         "Substance-Related Behavioral Risks & Harm Reduction"
       ],
       "featured": false,
-      "id": "pub-015"
+      "id": "pub-015",
+      "pdfUrl": "assets/pdfs/45_Awua_2025_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -324,7 +372,10 @@
         "Culture, Minority Stress & Health Disparities"
       ],
       "featured": false,
-      "id": "pub-016"
+      "id": "pub-016",
+      "pdfUrl": "assets/pdfs/44_Hechanova_2024_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -343,7 +394,10 @@
         "Culture, Minority Stress & Health Disparities"
       ],
       "featured": false,
-      "id": "pub-017"
+      "id": "pub-017",
+      "pdfUrl": "assets/pdfs/43_Botor_2024_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -383,7 +437,10 @@
         "Culture, Minority Stress & Health Disparities"
       ],
       "featured": false,
-      "id": "pub-019"
+      "id": "pub-019",
+      "pdfUrl": "assets/pdfs/41_Hechanova_2024_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -402,7 +459,11 @@
         "Etiology & Risk Factors for Substance Use"
       ],
       "featured": false,
-      "id": "pub-020"
+      "id": "pub-020",
+      "pdfUrl": "assets/pdfs/40_Awua_2024_E_Cigarette_Systematic_Review_AAM.pdf",
+      "pdfType": "Accepted Manuscript",
+      "pdfLabel": "Accepted Manuscript (AAM)",
+      "pdfCredit": "This is an Accepted Manuscript of an article published by Taylor & Francis in The American Journal of Drug and Alcohol Abuse on June 4, 2024, available at https://doi.org/10.1080/00952990.2024.2346928."
     },
     {
       "category": "Peer-Reviewed Article",
@@ -421,7 +482,10 @@
         "Help-Seeking, Stigma, Treatment & Recovery Systems"
       ],
       "featured": true,
-      "id": "pub-021"
+      "id": "pub-021",
+      "pdfUrl": "assets/pdfs/39_Tuliao_2024_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -440,7 +504,10 @@
         "Help-Seeking, Stigma, Treatment & Recovery Systems"
       ],
       "featured": true,
-      "id": "pub-022"
+      "id": "pub-022",
+      "pdfUrl": "assets/pdfs/38_Tuliao_2023_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -460,7 +527,10 @@
         "Culture, Minority Stress & Health Disparities"
       ],
       "featured": false,
-      "id": "pub-023"
+      "id": "pub-023",
+      "pdfUrl": "assets/pdfs/37_Botor_2023_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -479,7 +549,10 @@
         "Help-Seeking, Stigma, Treatment & Recovery Systems"
       ],
       "featured": false,
-      "id": "pub-024"
+      "id": "pub-024",
+      "pdfUrl": "assets/pdfs/36_Lauricella_2023_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -498,7 +571,10 @@
         "Help-Seeking, Stigma, Treatment & Recovery Systems"
       ],
       "featured": false,
-      "id": "pub-025"
+      "id": "pub-025",
+      "pdfUrl": "assets/pdfs/35_Tuliao_2022_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -518,7 +594,10 @@
         "Substance-Related Behavioral Risks & Harm Reduction"
       ],
       "featured": false,
-      "id": "pub-026"
+      "id": "pub-026",
+      "pdfUrl": "assets/pdfs/34_Mullet_2022_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -538,7 +617,10 @@
         "Culture, Minority Stress & Health Disparities"
       ],
       "featured": false,
-      "id": "pub-027"
+      "id": "pub-027",
+      "pdfUrl": "assets/pdfs/33_Tuliao_2021_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -559,7 +641,10 @@
         "Culture, Minority Stress & Health Disparities"
       ],
       "featured": false,
-      "id": "pub-028"
+      "id": "pub-028",
+      "pdfUrl": "assets/pdfs/32_Hawkins_2021_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -578,7 +663,10 @@
         "Substance-Related Behavioral Risks & Harm Reduction"
       ],
       "featured": false,
-      "id": "pub-029"
+      "id": "pub-029",
+      "pdfUrl": "assets/pdfs/31_Edwards_2020_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -598,7 +686,10 @@
         "Culture, Minority Stress & Health Disparities"
       ],
       "featured": false,
-      "id": "pub-030"
+      "id": "pub-030",
+      "pdfUrl": "assets/pdfs/30_Hechanova_2020_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -619,7 +710,10 @@
         "Quantitative Methods & Psychometrics"
       ],
       "featured": false,
-      "id": "pub-031"
+      "id": "pub-031",
+      "pdfUrl": "assets/pdfs/29_Klanecky_2020_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -639,7 +733,10 @@
         "Help-Seeking, Stigma, Treatment & Recovery Systems"
       ],
       "featured": false,
-      "id": "pub-032"
+      "id": "pub-032",
+      "pdfUrl": "assets/pdfs/28_King_2020_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -659,7 +756,10 @@
         "Quantitative Methods & Psychometrics"
       ],
       "featured": true,
-      "id": "pub-033"
+      "id": "pub-033",
+      "pdfUrl": "assets/pdfs/27_Tuliao_2020_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -678,7 +778,10 @@
         "Culture, Minority Stress & Health Disparities"
       ],
       "featured": false,
-      "id": "pub-034"
+      "id": "pub-034",
+      "pdfUrl": "assets/pdfs/26_Alampay_2020_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -699,7 +802,10 @@
         "Quantitative Methods & Psychometrics"
       ],
       "featured": false,
-      "id": "pub-035"
+      "id": "pub-035",
+      "pdfUrl": "assets/pdfs/25_Tuliao_2020_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -718,7 +824,10 @@
         "Help-Seeking, Stigma, Treatment & Recovery Systems"
       ],
       "featured": false,
-      "id": "pub-036"
+      "id": "pub-036",
+      "pdfUrl": "assets/pdfs/24_Tuliao_2019_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -739,7 +848,10 @@
         "Quantitative Methods & Psychometrics"
       ],
       "featured": false,
-      "id": "pub-037"
+      "id": "pub-037",
+      "pdfUrl": "assets/pdfs/23_Tuliao_2019_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -759,7 +871,10 @@
         "Culture, Minority Stress & Health Disparities"
       ],
       "featured": false,
-      "id": "pub-038"
+      "id": "pub-038",
+      "pdfUrl": "assets/pdfs/22_Tuliao_2019_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -780,7 +895,10 @@
       ],
       "featured": false,
       "pressUrl": "https://www.publicnewsservice.org/2018-08-16/criminal-justice/restorative-justice-class-cuts-costs-of-incarceration/a63705-1",
-      "id": "pub-039"
+      "id": "pub-039",
+      "pdfUrl": "assets/pdfs/21_Kennedy_J.D._2019_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -799,7 +917,10 @@
         "Substance-Related Behavioral Risks & Harm Reduction"
       ],
       "featured": false,
-      "id": "pub-040"
+      "id": "pub-040",
+      "pdfUrl": "assets/pdfs/20_Tuliao_2018_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -819,7 +940,10 @@
         "Culture, Minority Stress & Health Disparities"
       ],
       "featured": false,
-      "id": "pub-041"
+      "id": "pub-041",
+      "pdfUrl": "assets/pdfs/19_Hechanova_2018_Community_Drug_Intervention_CC_BY.pdf",
+      "pdfType": "Open Access",
+      "pdfLabel": "Open Access PDF (CC BY)"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -839,7 +963,10 @@
         "Quantitative Methods & Psychometrics"
       ],
       "featured": false,
-      "id": "pub-042"
+      "id": "pub-042",
+      "pdfUrl": "assets/pdfs/18_Tuliao_2017_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -859,7 +986,10 @@
         "Culture, Minority Stress & Health Disparities"
       ],
       "featured": false,
-      "id": "pub-043"
+      "id": "pub-043",
+      "pdfUrl": "assets/pdfs/17_Tuliao_2017_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -878,7 +1008,10 @@
         "Etiology & Risk Factors for Substance Use"
       ],
       "featured": false,
-      "id": "pub-044"
+      "id": "pub-044",
+      "pdfUrl": "assets/pdfs/16_Klanecky_2016_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -899,7 +1032,10 @@
         "Quantitative Methods & Psychometrics"
       ],
       "featured": false,
-      "id": "pub-045"
+      "id": "pub-045",
+      "pdfUrl": "assets/pdfs/15_Tuliao_2016_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -919,7 +1055,10 @@
         "Culture, Minority Stress & Health Disparities"
       ],
       "featured": false,
-      "id": "pub-046"
+      "id": "pub-046",
+      "pdfUrl": "assets/pdfs/14_Tuliao_2016_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -938,7 +1077,11 @@
         "Etiology & Risk Factors for Substance Use"
       ],
       "featured": false,
-      "id": "pub-047"
+      "id": "pub-047",
+      "pdfUrl": "assets/pdfs/13_Tuliao_2016_Alcohol_Expectancies_AAM.pdf",
+      "pdfType": "Accepted Manuscript",
+      "pdfLabel": "Accepted Manuscript (AAM)",
+      "pdfCredit": "This is an Accepted Manuscript of an article published by Taylor & Francis in Journal of Dual Diagnosis on January 30, 2016, available at https://doi.org/10.1080/15504263.2016.1146382."
     },
     {
       "category": "Peer-Reviewed Article",
@@ -958,7 +1101,11 @@
         "Substance-Related Behavioral Risks & Harm Reduction"
       ],
       "featured": false,
-      "id": "pub-048"
+      "id": "pub-048",
+      "pdfUrl": "assets/pdfs/12_Wahlstrom_2015_PTSD_and_Aggression_AAM.pdf",
+      "pdfType": "Accepted Manuscript",
+      "pdfLabel": "Accepted Manuscript (AAM)",
+      "pdfCredit": "This is an Accepted Manuscript of an article published by Taylor & Francis in Journal of Dual Diagnosis on March 17, 2015, available at https://doi.org/10.1080/15504263.2015.1025026."
     },
     {
       "category": "Peer-Reviewed Article",
@@ -979,7 +1126,10 @@
       ],
       "featured": true,
       "pressUrl": "http://www.bworldonline.com/are-filipinas-getting-the-mental-health-care-they-need/",
-      "id": "pub-049"
+      "id": "pub-049",
+      "pdfUrl": "assets/pdfs/11_Tuliao_2014_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -999,7 +1149,10 @@
         "Substance-Related Behavioral Risks & Harm Reduction"
       ],
       "featured": false,
-      "id": "pub-050"
+      "id": "pub-050",
+      "pdfUrl": "assets/pdfs/10_Tuliao_2014_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -1020,7 +1173,10 @@
         "Quantitative Methods & Psychometrics"
       ],
       "featured": false,
-      "id": "pub-051"
+      "id": "pub-051",
+      "pdfUrl": "assets/pdfs/09_Tuliao_2014_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -1061,7 +1217,10 @@
         "Culture, Minority Stress & Health Disparities"
       ],
       "featured": false,
-      "id": "pub-053"
+      "id": "pub-053",
+      "pdfUrl": "assets/pdfs/07_Tuliao_2011_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -1082,7 +1241,10 @@
         "Culture, Minority Stress & Health Disparities"
       ],
       "featured": false,
-      "id": "pub-054"
+      "id": "pub-054",
+      "pdfUrl": "assets/pdfs/06_Bello_2011_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -1102,7 +1264,10 @@
         "Culture, Minority Stress & Health Disparities"
       ],
       "featured": false,
-      "id": "pub-055"
+      "id": "pub-055",
+      "pdfUrl": "assets/pdfs/05_Hechanova_2011_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -1122,7 +1287,10 @@
         "Culture, Minority Stress & Health Disparities"
       ],
       "featured": false,
-      "id": "pub-056"
+      "id": "pub-056",
+      "pdfUrl": "assets/pdfs/04_Tuliao_2010_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -1162,7 +1330,10 @@
         "Help-Seeking, Stigma, Treatment & Recovery Systems"
       ],
       "featured": false,
-      "id": "pub-058"
+      "id": "pub-058",
+      "pdfUrl": "assets/pdfs/02_Tuliao_2008_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Peer-Reviewed Article",
@@ -1181,7 +1352,10 @@
         "Help-Seeking, Stigma, Treatment & Recovery Systems"
       ],
       "featured": false,
-      "id": "pub-059"
+      "id": "pub-059",
+      "pdfUrl": "assets/pdfs/01_Tuliao_2008_Reformatted.pdf",
+      "pdfType": "Author Copy",
+      "pdfLabel": "Author Copy PDF"
     },
     {
       "category": "Under Review",

@@ -748,6 +748,7 @@ function getFilteredPublications() {
 }
 
 function renderPubCard(p) {
+  const requestMailto = `mailto:${state.site.lab.email}?subject=${encodeURIComponent('PDF Request: ' + p.title)}&body=${encodeURIComponent('Hello Dr. Tuliao,\n\nCould I please request a private copy of the following work for individual research or educational use?\n\n' + p.citation + '\n\nThank you!')}`;
   return `
     <article class="pub-item">
       <div class="pub-meta-top">
@@ -755,17 +756,23 @@ function renderPubCard(p) {
           <span class="pub-year-badge">${esc(p.yearLabel)}</span>
           <span class="pub-status-badge">${esc(p.category === 'Peer-Reviewed Article' ? p.status : p.category)}</span>
           ${(p.mentoredGrad || p.mentoredUndergrad) ? `<span class="tag">Mentored Student Co-Author</span>` : ''}
+          ${p.pdfType === 'Open Access' ? `<span class="tag tag-teal">Open Access</span>` : ''}
         </div>
         ${p.citations !== null && p.citations > 0 ? `<span style="font-family:var(--font-mono);font-size:0.75rem;color:var(--ink-muted);">${p.citations} citations</span>` : ''}
       </div>
       <h3 class="pub-title">${esc(p.title)}</h3>
       <p class="pub-authors">${esc(p.authors)}</p>
       ${p.venue ? `<p class="pub-venue">${esc(p.venue)}</p>` : ''}
+      ${p.pdfCredit ? `<p style="font-size:0.78rem;color:var(--ink-muted);margin:0.45rem 0 0;border-left:2px solid var(--border);padding-left:0.65rem;line-height:1.5;">${esc(p.pdfCredit)}</p>` : ''}
       <div class="pub-footer">
         <div class="tag-row">
           ${p.pillars.slice(0, 3).map(t => `<span class="tag">${esc(t)}</span>`).join('')}
         </div>
         <div class="pub-actions">
+          ${p.pdfUrl
+            ? `<a href="${esc(p.pdfUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" title="${esc(p.pdfLabel || 'Author Copy PDF')}">PDF ↗</a>`
+            : `<a href="${esc(requestMailto)}" class="btn btn-secondary btn-sm">Request PDF</a>`
+          }
           ${p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">DOI / Article →</a>` : ''}
           <button type="button" class="btn btn-ghost btn-sm" data-copy-citation="${esc(p.citation)}">Copy APA</button>
         </div>
@@ -839,7 +846,8 @@ function renderPublications() {
                   <h3 style="font-family:var(--font-display);font-size:1.05rem;">${esc(p.title)}</h3>
                   <p style="font-size:0.86rem;color:var(--ink-secondary);margin:0;">${esc(p.authors)}</p>
                   <p style="font-size:0.84rem;font-style:italic;color:var(--ink-muted);margin:0;">${esc(p.venue)}</p>
-                  <div style="margin-top:auto;padding-top:0.65rem;">
+                  <div style="margin-top:auto;padding-top:0.65rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;">
+                    ${p.pdfUrl ? `<a href="${esc(p.pdfUrl)}" target="_blank" rel="noopener noreferrer" class="text-link" style="font-size:0.85rem;">Author Copy PDF <span class="arrow">↗</span></a>` : ''}
                     ${p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer" class="text-link" style="font-size:0.85rem;">Read via DOI <span class="arrow">→</span></a>` : ''}
                   </div>
                 </article>
@@ -887,6 +895,13 @@ function renderPublications() {
               : `<div class="card"><p style="margin:0;">No publications match your current filters. <button type="button" class="btn btn-ghost btn-sm" id="pub-reset-btn">Reset filters</button></p></div>`
             }
           </div>
+
+          <aside class="card" style="margin-top:2.25rem;background:var(--surface-alt);border-color:var(--border);">
+            <p class="mono-label" style="margin-bottom:0.35rem;">Author Copy &amp; Copyright Notice</p>
+            <p style="font-size:0.86rem;color:var(--ink-secondary);margin:0;line-height:1.65;">
+              Author copies, accepted manuscripts, and open-access PDFs on this page are provided solely for individual, non-commercial scholarly and educational use. Copyright for published versions remains with the respective publishers; please consult each article's linked DOI for the final Version of Record and exact published pagination. For proofs, book chapters, or manuscripts under review, click <strong>Request PDF</strong> to request a private copy directly from Dr. Tuliao.
+            </p>
+          </aside>
         </div>
       </section>
     </div>
