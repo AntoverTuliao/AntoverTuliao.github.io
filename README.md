@@ -10,7 +10,7 @@ This is a zero-maintenance **Path A** static website built with plain HTML, CSS,
 
 | What you want to update | File to edit |
 | :--- | :--- |
-| **Swap your CV** | Replace `assets/docs/Antover_Tuliao_CV_2026.docx` (or add a PDF and update `"cvFile"` in `data/site.json`) |
+| **Swap your CV** | Replace `assets/docs/Antover_Tuliao_CV_2026.pdf` (or update `"cvFile"` in `data/site.json`) |
 | **Add a new publication** | Add an item at the top of `"items"` in `data/publications.json` |
 | **Update students / alumni / partners** | Edit `data/people.json` |
 | **Upload a Measure or Syntax file** | Drop your PDF / `.R` / `.inp` / `.sps` file into `assets/resources/` and set `"fileUrl": "assets/resources/your-file.pdf"` in `data/research.json` |

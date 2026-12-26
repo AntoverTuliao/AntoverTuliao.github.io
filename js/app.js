@@ -273,7 +273,7 @@ function renderHome() {
             <p class="hero-sub">${esc(lab.heroLead)}</p>
             <div class="hero-actions">
               <a href="#research" class="btn btn-primary" id="hero-cta-research">Explore Research</a>
-              <a href="${esc(pi.cvFile)}" download class="btn btn-secondary" id="hero-cta-cv">${esc(pi.cvLabel)}</a>
+              <a href="${esc(pi.cvFile)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="hero-cta-cv">${esc(pi.cvLabel)}</a>
               <a href="#publications" class="btn btn-ghost" id="hero-cta-pubs">Publications (${pubMetrics.peerReviewedCount}) →</a>
             </div>
             <div class="hero-admissions-strip">
@@ -448,7 +448,7 @@ function renderAbout() {
                   ${esc(lab.phone)}
                 </p>
                 <div style="display:flex;flex-direction:column;gap:0.55rem;">
-                  <a href="${esc(pi.cvFile)}" download class="btn btn-primary btn-sm">${esc(pi.cvLabel)}</a>
+                  <a href="${esc(pi.cvFile)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">${esc(pi.cvLabel)}</a>
                   <a href="${esc(pi.googleScholar)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Google Scholar Profile</a>
                   <a href="${esc(pi.orcid)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">ORCID: ${esc(pi.orcidId)}</a>
                 </div>
@@ -1257,7 +1257,7 @@ function renderConnect() {
               <div style="display:flex;flex-wrap:wrap;gap:0.6rem;margin-top:0.5rem;">
                 <a href="${esc(pi.googleScholar)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Google Scholar</a>
                 <a href="${esc(pi.orcid)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">ORCID</a>
-                <a href="${esc(pi.cvFile)}" download class="btn btn-secondary btn-sm">Download CV</a>
+                <a href="${esc(pi.cvFile)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">CV (PDF)</a>
               </div>
             </div>
 
