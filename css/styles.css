@@ -1078,6 +1078,26 @@ h3 {
   padding-bottom: 0;
 }
 
+.editorial-journal-link {
+  display: inline;
+  font-weight: 700;
+  color: var(--navy);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+
+.editorial-journal-link span {
+  font-size: 0.78em;
+  color: var(--teal);
+  font-weight: 600;
+}
+
+.editorial-journal-link:hover {
+  color: var(--teal);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 /* ==========================================================================
    Research: Grants & Measures/Syntax
    ========================================================================== */

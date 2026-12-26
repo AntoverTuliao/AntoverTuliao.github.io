@@ -486,11 +486,13 @@ function renderAbout() {
             <ul class="list-clean">
               ${pi.editorialRoles.map(ed => `
                 <li class="list-row">
-                  <div>
-                    <strong style="color:var(--navy);">${esc(ed.journal)}</strong>
+                  <div style="flex:1 1 240px;">
+                    ${ed.url
+                      ? `<a href="${esc(ed.url)}" target="_blank" rel="noopener noreferrer" class="editorial-journal-link">${esc(ed.journal)} <span aria-hidden="true">↗</span></a>`
+                      : `<strong style="color:var(--navy);">${esc(ed.journal)}</strong>`}
                     <div style="font-size:0.86rem;color:var(--ink-secondary);">${esc(ed.role)}</div>
                   </div>
-                  <span class="mono-label" style="margin:0;">${esc(ed.period)}</span>
+                  <span class="mono-label" style="margin:0;white-space:nowrap;">${esc(ed.period)}</span>
                 </li>
               `).join('')}
             </ul>

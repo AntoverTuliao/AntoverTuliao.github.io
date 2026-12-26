@@ -32,7 +32,7 @@
       "Dr. Antover P. Tuliao is an Associate Professor and Kitty Harris Endowed Professor in the Department of Community, Family, and Addiction Sciences at Texas Tech University. He earned his Ph.D. in Clinical Psychology (APA-accredited) with a secondary emphasis in Quantitative Methods from the University of Nebraska–Lincoln, and completed his APA-accredited predoctoral clinical internship at the University of Washington School of Medicine (Adult Track).",
       "Before joining Texas Tech University in 2017, Dr. Tuliao served on the psychology faculty at Ateneo de Manila University and Miriam College in Quezon City, Philippines, where he earned his B.A. and M.A. in Psychology (Counseling) and managed international and digital behavioral health research initiatives. From 2020 to 2024, he directed TTU's Center for Addiction and Recovery Research (CARR).",
       "As a Licensed Psychologist and quantitative scientist, Dr. Tuliao bridges clinical addiction research, cross-cultural psychology, harm reduction, and advanced psychometric modeling. His scholarship spans risk pathways to substance use (such as trauma, emotion dysregulation, expectancies, and impulsivity); downstream substance-related harms including sexual assault victimization and perpetration, risky sexual behaviors, and protective behavioral strategies; stigma, treatment implementation, and recovery systems; and cultural and minority stress disparities across U.S., Filipinx/a/o, LGBTQ+, and international communities.",
-      "He serves on the editorial boards of Experimental and Clinical Psychopharmacology, Journal of Addiction Medicine (where he served as Statistics Editor from 2021–2024), Nature: Scientific Reports, Alcoholism Treatment Quarterly, and Substance Abuse: Research and Treatment."
+      "He serves on the editorial boards of Experimental and Clinical Psychopharmacology (Consulting Editor), Journal of Addiction Medicine (where he served as Statistical Editor from 2021–2024), Scientific Reports (Nature Portfolio), Alcoholism Treatment Quarterly, and Substance Use: Research and Treatment (formerly Substance Abuse: Research and Treatment)."
     ],
     "timeline": [
       {
@@ -74,33 +74,39 @@
     "editorialRoles": [
       {
         "role": "Editorial Board Member",
-        "journal": "Nature: Scientific Reports",
-        "period": "2025 – Present"
+        "journal": "Scientific Reports (Nature Portfolio)",
+        "period": "2025 – Present",
+        "url": "https://www.nature.com/srep/about/editors"
       },
       {
         "role": "Editorial Board Member",
         "journal": "Journal of Addiction Medicine",
-        "period": "2024 – Present"
+        "period": "2024 – Present",
+        "url": "https://www.ovid.com/jnls/journaladdictionmedicine/pages/editorial-board"
       },
       {
-        "role": "Statistics Editor",
+        "role": "Statistical Editor",
         "journal": "Journal of Addiction Medicine",
-        "period": "2021 – 2024"
+        "period": "2021 – 2024",
+        "url": "https://www.ovid.com/jnls/journaladdictionmedicine/pages/editorial-board"
       },
       {
         "role": "Editorial Board Member",
         "journal": "Alcoholism Treatment Quarterly",
-        "period": "2023 – Present"
+        "period": "2023 – Present",
+        "url": "https://www.tandfonline.com/journals/watq20/about-this-journal"
       },
       {
         "role": "Editorial Board Member",
-        "journal": "Substance Abuse: Research and Treatment",
-        "period": "2022 – Present"
+        "journal": "Substance Use: Research and Treatment (formerly Substance Abuse: Research and Treatment)",
+        "period": "2022 – Present",
+        "url": "https://journals.sagepub.com/editorial-board/sat"
       },
       {
-        "role": "Editorial Board Member (Former Statistics Reviewer, 2018–2020)",
+        "role": "Consulting Editor (Editorial Board; Former Statistics Reviewer, 2018–2020)",
         "journal": "Experimental and Clinical Psychopharmacology",
-        "period": "2021 – Present"
+        "period": "2021 – Present",
+        "url": "https://www.apa.org/pubs/journals/pha/editorial-board"
       }
     ],
     "honors": [
@@ -166,7 +172,7 @@
     {
       "date": "2025",
       "tag": "Editorial Service",
-      "title": "Dr. Tuliao appointed to the Editorial Board of Nature: Scientific Reports alongside continuing boards at Journal of Addiction Medicine and Experimental and Clinical Psychopharmacology.",
+      "title": "Dr. Tuliao appointed to the Editorial Board of Scientific Reports (Nature Portfolio) alongside continuing boards at Journal of Addiction Medicine and Experimental and Clinical Psychopharmacology.",
       "route": "#about"
     },
     {
